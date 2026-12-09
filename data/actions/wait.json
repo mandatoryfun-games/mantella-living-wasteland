@@ -1,0 +1,32 @@
+{
+    "identifier": "mantella_make_npc_wait",
+    "name": "Wait",
+    "description": "Make an NPC(s) wait.",
+    "key": "Wait",
+    "parameters": {
+        "source": {
+            "type": "array",
+            "description": "The NPC(s) to make wait.",
+            "items": {
+                "type": "string"
+            },
+            "scope": "conversation"
+        }
+    },
+    "required": [
+        "source"
+    ],
+    "prompt": "To wait, begin your response with '{key}:'.",
+    "allowed_games": [
+        "skyrim",
+        "skyrimvr",
+        "fallout4",
+        "fallout4vr"
+    ],
+    "requires_response": false,
+    "is-interrupting": false,
+    "allow_repeat": false,
+    "one-on-one": true,
+    "multi-npc": true,
+    "radiant": false
+}
