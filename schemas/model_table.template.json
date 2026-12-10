@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/model_table.schema.json",
+  "_about": "Which model answers which kind of call (src/model_table.py) - the one place models, their servers and their request settings are set; config.ini no longer has any. Checked against schemas/model_table.schema.json when the server starts and on every save. A spoken reply takes the first entry that applies: scene (a pack scene running) > npc (anyone in the room named there) > combat > pilot (the pilot answering) > group > follower > dialogue. Each entry: model, and optionally api (a service name such as OpenRouter, or a URL like http://host:5001/v1), key_file, max_tokens, temperature, top_p; dialogue, vision and function also fallback_context_size (the token limit used when Mantella does not know the model's own) and params (every request's settings). A spoken entry leaves out = dialogue's. summary and recall without a model run on dialogue's model, memory without one is off; vision or function without a model = the main model. Saved changes to spoken entries, recall and memory apply at once; dialogue, summary's api, vision and function at the next server start.",
+  "dialogue": {
+    "model": "google/gemma-4-31b-it",
+    "api": "OpenRouter",
+    "params": {
+      "max_tokens": 250,
+      "stop": ["#", "</think>"],
+      "extra_body": {
+        "reasoning": {"enabled": false},
+        "provider": {"zdr": true, "sort": "latency"}
+      }
+    },
+    "fallback_context_size": 8192
+  },
+  "follower": {},
+  "group": {},
+  "combat": {},
+  "pilot": {"model": "meta-llama/llama-3.3-70b-instruct"},
+  "summary": {"model": "meta-llama/llama-3.3-70b-instruct", "max_tokens": 1000},
+  "recall": {"model": "meta-llama/llama-3.3-70b-instruct"},
+  "memory": {"model": "anthropic/claude-sonnet-5.5"},
+  "npc": {},
+  "vision": {
+    "api": "OpenRouter",
+    "model": "google/gemma-3-12b-it",
+    "params": {"max_tokens": 100, "stop": ["#"]},
+    "fallback_context_size": 8192
+  },
+  "function": {},
+  "_version": 4
+}

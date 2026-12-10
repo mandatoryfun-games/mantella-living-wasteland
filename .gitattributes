@@ -1,0 +1,2 @@
+# cmd misreads labels in a batch file with Unix line ends
+*.bat text eol=crlf

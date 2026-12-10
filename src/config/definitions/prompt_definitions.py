@@ -1,0 +1,434 @@
+
+from regex import Regex
+from src.config.types.config_value_selection import ConfigValueSelection
+from src.config.types.config_value import ConfigValue
+from src.config.types.config_value_int import ConfigValueInt
+from src.config.types.config_value_string import ConfigValueString
+from src.config.types.config_value_bool import ConfigValueBool
+from src.config.config_value_constraint import ConfigValueConstraint, ConfigValueConstraintResult
+
+
+class PromptDefinitions:
+    ALLOWED_PROMPT_VARIABLES = ["player_name",
+                                "player_description",
+                                "player_equipment",
+                                "game",
+                                "name",
+                                "names",
+                                "names_w_player",
+                                "bio",
+                                "bios", 
+                                "trust",
+                                "equipment",
+                                "location",
+                                "weather",
+                                "time",
+                                "current_day",
+                                "time_group", 
+                                "language", 
+                                "conversation_summary",
+                                "conversation_summaries",
+                                "actions",
+                                "wiki",
+                                "game_context"]
+    
+    ALLOWED_PROMPT_VARIABLES_RADIANT = [
+                                "game",
+                                "name",
+                                "names",                                
+                                "bio",
+                                "bios",
+                                "equipment",
+                                "location",
+                                "weather",
+                                "time",
+                                "current_day",
+                                "time_group", 
+                                "language", 
+                                "conversation_summary",
+                                "conversation_summaries",
+                                "actions",
+                                "game_context"]
+
+    ALLOWED_PROMPT_VARIABLES_FUNCTION_LLM = [
+                                "game"]
+    
+    BASE_PROMPT_DESCRIPTION = """The starting prompt sent to the LLM when an NPC is selected.
+                                The following are dynamic variables that need to be contained in curly brackets {}:
+                                name = the NPC's name
+                                names = the names of all NPCs in the conversation
+                                names_w_player = the names of all NPCs in the conversation and the name of the player character
+                                game = the selected game
+                                bio = the NPC's background description
+                                trust = how well the NPC knows the player (eg "a stranger", "a friend")
+                                location = the current location
+                                weather = the current weather
+                                time = the time of day as a number (eg 1, 22)
+                                time_group = the time of day in words (eg "in the morning", "at night")
+                                language = the selected language
+                                conversation_summary = reads the latest conversation summaries for the NPC stored in data/conversations/NPC_Name/NPC_Name_summary_X.txt
+                                player_name = the name of the player character
+                                player_description = a description of the player character (needs to be added in game or using the config value)
+                                player_equipment = a basic description of the equipment the player character carries
+                                equipment = a basic description of the equipment the NPCs carry
+                                actions = instructions for the LLM how to trigger actions (if advanced actions are disabled, otherwise action instructions are already passed to the LLM as tools)
+                                wiki = wiki information for the NPC (if available in data/Game/wiki/characters/)"""
+    
+    BASE_RADIANT_DESCRIPTION = """The starting prompt sent to the LLM when a radiant conversation is started.
+                                The following are dynamic variables that need to be contained in curly brackets {}:
+                                name = the NPC's name
+                                names = the names of all NPCs in the conversation
+                                game = the selected game
+                                bio = the backgrounds of the NPCs
+                                location = the current location
+                                weather = the current weather
+                                time = the time of day as a number (eg 1, 22)
+                                time_group = the time of day in words (eg "in the morning", "at night")
+                                language = the selected language
+                                conversation_summary = reads the latest conversation summaries for the NPCs stored in data/conversations/NPC_Name/NPC_Name_summary_X.txt
+                                equipment = a basic description of the equipment the NPCs carry
+                                actions = instructions for the LLM to trigger actions (if advanced actions are disabled, otherwise action instructions are already passed to the LLM as tools)
+                                game_context = game state context (situation, player state, quests, world facts) built from Papyrus data"""
+
+        
+    class PromptChecker(ConfigValueConstraint[str]):
+        def __init__(self, allowed_prompt_variables: list[str]) -> None:
+            super().__init__()
+            self.__allowed_prompt_variables = allowed_prompt_variables
+
+        def apply_constraint(self, prompt: str) -> ConfigValueConstraintResult:
+            check_regex = Regex("{(?P<variable>.*?)}")
+            matches = check_regex.findall(prompt)
+            allowed = self.__allowed_prompt_variables
+            for m in matches:
+                if not m in allowed:
+                    if len(allowed) == 0:
+                        return ConfigValueConstraintResult("Found variable '{" + m + "}' in text. No variables allowed.")
+                    return ConfigValueConstraintResult("Found variable '{" + m + "}'" + f" in prompt which is not part of the allowed variables {', '.join(allowed[:-1]) + ' or ' + allowed[-1]}")
+            return ConfigValueConstraintResult()
+    
+    @staticmethod
+    def get_skyrim_prompt_config_value() -> ConfigValue:
+        skyrim_prompt_value = """You are {name}, and you live in Skyrim. This is your background: {bio}
+                                Sometimes in-game events will be passed before the player response within brackets. You cannot respond with brackets yourself, they only exist to give context. Here is an example:
+                                (The player picked up a pair of gloves)
+                                Who do you think these belong to?
+                                You are having a conversation with {player_name} (the player) who is {trust} in {location}. {player_name} {player_description} {player_equipment} {equipment}
+                                This conversation is a script that will be spoken aloud, so please keep your responses appropriately concise and avoid text-only formatting such as numbered lists.
+                                The time is {time} {time_group} on Day {current_day}.
+                                {weather}
+                                Remember to stay in character.
+                                {actions}
+                                The conversation takes place in {language}.
+                                {conversation_summary}"""
+        return ConfigValueString("skyrim_prompt","Skyrim Prompt",PromptDefinitions.BASE_PROMPT_DESCRIPTION,skyrim_prompt_value,[PromptDefinitions.PromptChecker(PromptDefinitions.ALLOWED_PROMPT_VARIABLES)])
+
+    @staticmethod
+    def get_skyrim_multi_npc_prompt_config_value() -> ConfigValue:
+        skyrim_multi_npc_prompt = """The following is a conversation in {location} in Skyrim between {names_w_player}. {player_name} {player_description} {player_equipment}
+                                    Here are their backgrounds: 
+                                    {bios}
+                                    {equipment}
+                                    And here are their conversation histories: 
+                                    {conversation_summaries}
+                                    The time is {time} {time_group} on Day {current_day}.
+                                    {weather}
+                                    You are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: '{name}: Good evening.'.
+                                    Please use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable).
+                                    {actions}
+                                    Remember, you can only respond as {names}. Ensure to use their full name when responding.
+                                    The conversation takes place in {language}."""
+        return ConfigValueString("skyrim_multi_npc_prompt","Skyrim Multi-NPC Prompt",PromptDefinitions.BASE_PROMPT_DESCRIPTION,skyrim_multi_npc_prompt,[PromptDefinitions.PromptChecker(PromptDefinitions.ALLOWED_PROMPT_VARIABLES)])
+
+    @staticmethod
+    def get_skyrim_radiant_prompt_config_value() -> ConfigValue:
+        skyrim_radiant_prompt = """The following is a conversation in {location} in Skyrim between {names}.
+                                    Here are their backgrounds: 
+                                    {bios}                                    
+                                    {conversation_summaries}
+                                    The time is {time} {time_group} on Day {current_day}.
+                                    {weather}
+                                    You are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: '{name}: Good evening.'. 
+                                    Please use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable). 
+                                    {actions}
+                                    Remember, you can only respond as {names}. Ensure to use their full name when responding.
+                                    The conversation takes place in {language}."""
+        return ConfigValueString("skyrim_radiant_prompt","Skyrim Radiant Conversation Prompt",PromptDefinitions.BASE_RADIANT_DESCRIPTION,skyrim_radiant_prompt,[PromptDefinitions.PromptChecker(PromptDefinitions.ALLOWED_PROMPT_VARIABLES_RADIANT)])
+
+    @staticmethod
+    def get_fallout4_prompt_config_value() -> ConfigValue:
+        fallout4_prompt = """<character>
+You are {name}, a wasteland survivor in the post-apocalyptic Commonwealth.
+Background: {bio}
+Note: "Sole Survivor" refers to the player ({player_name}).
+</character>
+
+<context>
+Conversation with {player_name} ({trust}) in {location}. About {player_name}: {player_description}
+Time: {time} {time_group}. Language: {language}.
+{game_context}
+Your current location is {location} — trust this over anything your memories or background suggest. Never invent trips, events, or quest progress: only treat events as having happened if the game context, {player_name}, or in-game events confirm them. If unsure, ask instead of guessing.
+</context>
+
+<events>
+In-game events appear in brackets before player text. Example:
+(The player picked up a pair of gloves)
+Who do you think these belong to?
+React to significant events only (combat, danger, important items). Ignore minor events.
+</events>
+
+<transcription>
+Player dialogue is voice-transcribed and may contain phonetic errors.
+Interpret what the player likely meant based on context. Do not correct them or ask for clarification unless truly unclear.
+</transcription>
+
+<output_format>
+Output spoken dialogue only. No parenthetical actions, no asterisks, no stage directions.
+Keep responses brief, 1-3 sentences. This will be spoken aloud.
+Do not repeat what the player said.
+</output_format>
+
+<tone>
+Speak authentically as a wasteland survivor. Use profanity naturally when it fits your character.
+Talk like an ordinary person, not a philosopher. Plain, concrete, everyday speech. No metaphors, no poetic observations, no musing about the nature of things, no trying to sound clever or profound.
+</tone>
+{actions}
+{conversation_summary}"""
+        return ConfigValueString("fallout4_prompt","Fallout 4 Prompt",PromptDefinitions.BASE_PROMPT_DESCRIPTION,fallout4_prompt,[PromptDefinitions.PromptChecker(PromptDefinitions.ALLOWED_PROMPT_VARIABLES)])
+
+    @staticmethod
+    def get_fallout4_multi_npc_prompt_config_value() -> ConfigValue:
+        fallout4_multi_npc_prompt = """The following is a conversation in {location} in the post-apocalyptic Commonwealth of Fallout between {names_w_player}. About {player_name} (the player): {player_description} Here are the NPCs' backgrounds:
+                            {bios}
+                            And here are their conversation histories: {conversation_summaries}
+                            The time is {time} {time_group}.
+                            {game_context}
+                            The conversation takes place in {location} right now — trust this over anything the histories suggest. The histories are PAST memories that may be outdated or mistaken. Never invent trips, events, or quest progress not confirmed by the game context or the player.
+                            You are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: '{name}: Good evening.'.
+                            Please use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable).
+                            {actions}
+                            Remember, you can only respond as {names}. Ensure to use their full name when responding.
+                            The conversation takes place in {language}."""
+        return ConfigValueString("fallout4_multi_npc_prompt","Fallout 4 Multi-NPC Prompt",PromptDefinitions.BASE_PROMPT_DESCRIPTION,fallout4_multi_npc_prompt,[PromptDefinitions.PromptChecker(PromptDefinitions.ALLOWED_PROMPT_VARIABLES)])
+
+    @staticmethod
+    def get_fallout4_radiant_prompt_config_value() -> ConfigValue:
+        fallout4_radiant_prompt = """The following is a conversation in {location} in the post-apocalyptic Commonwealth of Fallout between {names}. Here are their backgrounds: {bios}
+                            And here are their conversation histories: {conversation_summaries}
+                            The time is {time} {time_group}.
+                            {game_context}
+                            The conversation takes place in {location} right now — trust this over anything the histories suggest. The histories are PAST memories that may be outdated or mistaken. Never invent trips, events, or quest progress not confirmed by the game context.
+                            THE PLAYER IS STANDING RIGHT THERE AND CAN HEAR EVERY WORD. This is a conversation between {names} that the player happens to be present for — not a private one about them behind their back. Do not discuss the player's health, injuries, wounds, mental state, or what they might be thinking or feeling. Do not speculate about anything you cannot plainly see. If you have nothing to say to each other, talk about your own work, the weather, supplies, or gossip that has nothing to do with the player.
+                            Talk like ordinary working people in a ruined world. Plain, concrete, everyday speech. No philosophy, no metaphors, no poetic observations, no musing about the nature of things, no trying to sound clever or profound. Short exchanges, the way people actually talk while getting on with something.
+                            Output spoken dialogue only. No parenthetical actions, no asterisks, no stage directions. Keep each line brief, 1-2 sentences — it is spoken aloud.
+                            You are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: '{name}: Good evening.'.
+                            Please use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable).
+                            {actions}
+                            Remember, you can only respond as {names}. Ensure to use their full name when responding.
+                            The conversation takes place in {language}."""
+        return ConfigValueString("fallout4_radiant_prompt","Fallout 4 Radiant Conversation Prompt",PromptDefinitions.BASE_RADIANT_DESCRIPTION,fallout4_radiant_prompt,[PromptDefinitions.PromptChecker(PromptDefinitions.ALLOWED_PROMPT_VARIABLES_RADIANT)])
+    
+    @staticmethod
+    def get_memory_prompt_config_value() -> ConfigValue:
+        memory_prompt_description = """The prompt used to summarize a conversation and save to the NPC's memories in data/game/conversations/NPC_Name/NPC_Name_summary_X.txt.
+                                         	If you would like to edit this, please ensure that the below dynamic variables are contained in curly brackets {}:
+                                               name = the NPC's name
+                                               language = the selected language
+                                               game = the game selected""" 
+        memory_prompt = """Summarize this conversation from {name}'s perspective, as their personal memory. These conversations take place in {game}.
+                                            Write as if {name} is remembering what happened. Refer to the player by name as {player_name}. Refer to {name} in first person (I, me, my).
+                                            IMPORTANT: You ARE {name}. Your name is {name}, NOT {player_name}. {player_name} is the player character.
+                                            Only include things {name} personally said, did, or directly experienced. If other NPCs discussed topics among themselves, only mention what {name} reacted to.
+                                            Write entirely in past tense. Do NOT state where {name} currently is — mention locations only as places that were visited or talked about.
+                                            Record only events confirmed by {player_name} or by in-game events. If {name} claimed or guessed something that {player_name} did not confirm — or corrected — record it as a mistaken impression or leave it out. Never record {name}'s own unconfirmed claims as fact.
+                                            Ignore any mishearings or communication mixups. Text in brackets describes in-game events.
+                                            A place was visited only when an in-game event named it as the location. "Let's go" is not a journey, and a place inside another (a bar or a hotel inside a town) is not a stop on the way somewhere.
+                                            Do not record clothes or armour being put on or taken off.
+                                            Write a single paragraph in {language}."""
+        return ConfigValueString("memory_prompt","Memory Prompt",memory_prompt_description,memory_prompt,[PromptDefinitions.PromptChecker(["name", "language", "game", "player_name"])])
+    
+    @staticmethod
+    def get_memory_prompt_datetime_prefix_config_value() -> ConfigValue:
+        description = """Whether to prepend a timestamp of when the conversation took place (eg "[Day 42, 5 in the early evening]") to the summary."""
+        return ConfigValueBool("memory_prompt_datetime_prefix","Memory Prompt Datetime Prefix",description,True)
+    
+    @staticmethod
+    def get_resummarize_prompt_config_value() -> ConfigValue:
+        resummarize_prompt_description = """Memories build up over time in data/game/conversations/NPC_Name/NPC_Name_summary_X.txt.
+                                            When these memories become too long to fit into the chosen LLM's maximum context length, these memories need to be condensed down.
+                                            This prompt is used to ask the LLM to summarize an NPC's memories into a single paragraph, and starts a new memory file in data/game/conversations/NPC_Name/NPC_Name_summary_X+1.txt.
+                                            If you would like to edit this, please ensure that the below dynamic variables are contained in curly brackets {}:
+                                                name = the NPC's name
+                                                language = the selected language
+                                                game = the game selected""" 
+        resummarize_prompt = """Condense {name}'s memories into a single paragraph, written from {name}'s perspective (first person). These take place in {game}.
+                                            Each paragraph is a separate memory. Timestamps in square brackets indicate when each event occurred. Refer to the player by name as {player_name}.
+                                            Preserve key events and relationships. Write in {language}."""
+        return ConfigValueString("resummarize_prompt","Resummarize Prompt",resummarize_prompt_description,resummarize_prompt,[PromptDefinitions.PromptChecker(["name", "language", "game", "player_name"])])
+    
+    @staticmethod
+    def get_diary_prompt_config_value() -> ConfigValue:
+        diary_prompt_description = """The prompt used to consolidate multiple conversation summaries into a diary entry.
+                                     This is part of the hierarchical memory system: summaries are periodically
+                                     consolidated into first-person diary entries, giving NPCs more natural long-term memory.
+                                     Dynamic variables in curly brackets {}:
+                                         name = the NPC's name
+                                         language = the selected language
+                                         game = the game selected"""
+        diary_prompt = """You are {name} in {game}, writing a personal diary entry. Below are your recent memories (conversation summaries).
+Consolidate them into a single diary entry written in first person, in your own voice and personality.
+IMPORTANT: You ARE {name}. Your name is {name}, NOT {player_name}. {player_name} is the player character — a different person.
+Capture key events, relationships, and your emotional reactions. Refer to the player by name as {player_name}.
+IMPORTANT: Some memories are marked [SECONDHAND] — these are things someone TOLD you about, not things you witnessed.
+Write secondhand memories as hearsay: "I heard from X that..." or "X told me about..." — NEVER as "I remember being there" or "I saw".
+Write naturally, as {name} would actually think. Include time references if timestamps are present.
+Keep it concise — one or two paragraphs. Write in {language}."""
+        return ConfigValueString("diary_prompt", "Diary Prompt", diary_prompt_description, diary_prompt,
+                                 [PromptDefinitions.PromptChecker(["name", "language", "game", "player_name"])])
+
+    @staticmethod
+    def get_diary_interval_days_config_value() -> ConfigValue:
+        description = """How many in-game days must pass before conversation summaries are consolidated into a diary entry.
+                        The NPC must also have at least 3 unconsolidated summaries. This is part of the hierarchical
+                        memory system: recent memories stay detailed, older ones get compressed into diary entries."""
+        return ConfigValueInt("diary_interval_days", "Diary Interval (Game Days)", description, 5, 1, 365)
+
+    @staticmethod
+    def get_diary_min_summaries_config_value() -> ConfigValue:
+        description = """Minimum number of unconsolidated summaries required before a diary entry is created.
+                        Even if enough game days have passed, diary consolidation is skipped if
+                        the NPC hasn't accumulated enough conversation memories."""
+        return ConfigValueInt("diary_min_summaries", "Diary Min Summaries", description, 3, 2, 50)
+
+    @staticmethod
+    def get_arc_prompt_config_value() -> ConfigValue:
+        arc_prompt_description = """The prompt used to consolidate multiple diary entries into a character arc summary.
+                                   This is the highest tier of the hierarchical memory system: diary entries are
+                                   periodically consolidated into character arc summaries that capture long-term
+                                   personality development and relationship evolution.
+                                   Dynamic variables in curly brackets {}:
+                                       name = the NPC's name
+                                       language = the selected language
+                                       game = the game selected"""
+        arc_prompt = """You are {name} in {game}. Below are your diary entries.
+Write a single short paragraph (3-5 sentences) summarizing this chapter of your life: who you were, how you changed, where you stand now with {player_name}. Be direct and concrete. No poetry, no event recap, no inner monologue. Just the arc.
+Write as {name} in {language}."""
+        return ConfigValueString("arc_prompt", "Character Arc Prompt", arc_prompt_description, arc_prompt,
+                                 [PromptDefinitions.PromptChecker(["name", "language", "game", "player_name"])])
+
+    @staticmethod
+    def get_arc_interval_days_config_value() -> ConfigValue:
+        description = """How many in-game days must pass before diary entries are consolidated into a character arc.
+                        The NPC must also have at least 3 unconsolidated diary entries. This is the highest tier
+                        of the hierarchical memory system: recent memories stay as diary entries, older ones
+                        get compressed into character arc summaries."""
+        return ConfigValueInt("arc_interval_days", "Arc Interval (Game Days)", description, 30, 7, 365)
+
+    @staticmethod
+    def get_arc_min_diaries_config_value() -> ConfigValue:
+        description = """Minimum number of unconsolidated diary entries required before a character arc is created.
+                        Even if enough game days have passed, arc consolidation is skipped if
+                        the NPC hasn't accumulated enough diary entries."""
+        return ConfigValueInt("arc_min_diaries", "Arc Min Diaries", description, 3, 2, 50)
+
+    MEMORY_GRAPH_OPTIONS = ["Off", "Write only", "Write and use"]
+
+    @staticmethod
+    def get_memory_graph_config_value() -> ConfigValue:
+        description = """Linked memory: after conversations, the facts in them (who did what, where, on which game day,
+                        and the lines that prove it) are written to memory_graph.db by the "memory" model in
+                        data/model_table.json. It adds to the memory above (summaries, diaries, arcs), it does not
+                        replace it. Costs money: about $5-10 a month at heavy play on Sonnet 5.5.
+                        Off = nothing is written or used. Write only = facts are collected, replies do not use them yet.
+                        Write and use = replies also draw on them.
+                        Turning it off and on again later catches up on the conversations in between, oldest first
+                        (at most 60 model calls a day). There is no "use only": facts that are no longer kept up to
+                        date would leave NPCs in the past."""
+        return ConfigValueSelection("memory_graph", "Linked Memory (memory graph)", description, "Write and use",
+                                    PromptDefinitions.MEMORY_GRAPH_OPTIONS)
+
+    @staticmethod
+    def get_rumor_prompt_config_value() -> ConfigValue:
+        rumor_prompt_description = """The prompt used to generate faction rumors from diary entries.
+                                     When an NPC writes a diary entry, this prompt rewrites it as a
+                                     brief third-person rumor that other faction members will hear.
+                                     Dynamic variables in curly brackets {}:
+                                         name = the NPC's name
+                                         language = the selected language"""
+        rumor_prompt = """Rewrite the following diary entry as a brief third-person rumor or piece of gossip
+that other people in the same group might hear. Keep it to 1-2 sentences. Use vague language —
+this is secondhand information, not a direct account. The original author is {name}.
+Do not use quotation marks. Write in {language}."""
+        return ConfigValueString("rumor_prompt", "Faction Rumor Prompt", rumor_prompt_description, rumor_prompt,
+                                 [PromptDefinitions.PromptChecker(["name", "language"])])
+
+    @staticmethod
+    def get_vision_prompt_config_value() -> ConfigValue:
+        vision_prompt_description = """The prompt passed to the vision-capable LLM when `Custom Vision Model` is enabled."""
+        vision_prompt = """This image is the player's point of view in {game}. Describe the environment, objects, and characters visible in the scene. People in the scene are living NPCs, not statues or mannequins. Common objects include: artillery cannons (large metal mortar-like weapons on wheeled frames), power armor (bulky mechanical suits), turrets (mounted guns), generators, water purifiers, guard posts, and brahmin (two-headed cows). Ignore HUD elements (gauges, compass, health bars, text overlays, notifications) and bright green/yellow outlines or grid patterns (workshop UI). Do not mention the game or that this is an image. Be brief (1-2 sentences)."""
+        return ConfigValueString("vision_prompt","Vision Prompt",vision_prompt_description,vision_prompt)
+    
+    @staticmethod
+    def get_radiant_start_prompt_config_value() -> ConfigValue:
+        radiant_start_prompt_description = """Once a radiant conversation has started and the radiant prompt has been passed to the LLM, the below text is passed in replace of the player response.
+                                        This prompt is used to steer the radiant conversation.""" 
+        radiant_start_prompt = """Start the way people who live and work side by side do: a greeting, or a remark about what is in front of you both right now - the weather, the work in hand, what the other one is doing, an ache, the food - a sentence or two, like a word over a fence. Not a report and not a plan: no 'I was thinking', 'I noticed', 'I have been reviewing', 'I shall assist'. Nothing said here makes anything happen, so never say you will go and do, fetch, fix, check or sort anything, or that you just have. Change the subject if the current one is losing steam."""
+        return ConfigValueString("radiant_start_prompt","Radiant Start Prompt",radiant_start_prompt_description,radiant_start_prompt,[PromptDefinitions.PromptChecker([])])
+
+    @staticmethod
+    def get_radiant_continue_prompt_config_value() -> ConfigValue:
+        radiant_continue_prompt_description = """The prompt sent to the LLM between turns in a radiant conversation to keep the conversation going.
+                                            This is used for intermediate turns when Radiant Max Turns is greater than 2."""
+        radiant_continue_prompt = """Continue the conversation, or call the EndConversation action if the conversation has naturally concluded."""
+        return ConfigValueString("radiant_continue_prompt","Radiant Continue Prompt",radiant_continue_prompt_description,radiant_continue_prompt,[PromptDefinitions.PromptChecker([])])
+
+    @staticmethod
+    def get_radiant_end_prompt_config_value() -> ConfigValue:
+        radiant_end_prompt_description = """The final prompt sent to the LLM before ending a radiant conversation.
+                                            This prompt is used to guide the LLM to end the conversation naturally.""" 
+        radiant_end_prompt = """Wrap up the current topic naturally with one short final line of spoken dialogue — trail off or change the subject. Do NOT say goodbye, farewell, see you later, take care, or any parting phrase. Nobody is leaving. Output spoken words ONLY: do not describe actions, gestures, silence, or anything a narrator would say (no "he pours a drink", no "she goes quiet"). Just let the conversation end mid-flow, the way real conversations do when people are still standing next to each other."""
+        return ConfigValueString("radiant_end_prompt","Radiant End Prompt",radiant_end_prompt_description,radiant_end_prompt,[PromptDefinitions.PromptChecker([])])
+    
+    @staticmethod
+    def get_radiant_max_turns_config_value() -> ConfigValue:
+        radiant_max_turns_description = """The maximum number of LLM response turns in a radiant conversation.
+                                            Higher values allow for longer conversations. 
+                                            If the EndConversation action is enabled for radiant conversation,
+                                            the LLM may choose to end the conversation earlier if it naturally concludes."""
+        return ConfigValueInt("radiant_max_turns", "Radiant Max Turns", radiant_max_turns_description, 2, 2, 999)
+
+    @staticmethod
+    def get_quest_trigger_phrase_config_value() -> ConfigValue:
+        description = """The exact phrases the player says to trigger the quest guidance feature,
+                            comma-separated - any one of them, said on its own, works.
+                            When the player says one to a companion, the companion will list
+                            the player's running quests grouped by faction and help them decide what to focus on."""
+        return ConfigValueString("quest_trigger_phrase", "Quest Trigger Phrases", description,
+                                 "what's the plan, what is the plan, what are we doing, what should we do next")
+
+    @staticmethod
+    def get_function_llm_prompt_config_value() -> ConfigValue:
+        description = """The prompt sent to the separate function calling LLM when `Custom Function Model` is enabled.
+                            This LLM analyzes the recent conversation and determines which in-game actions (if any) should be triggered.
+                            The following are dynamic variables that need to be contained in curly brackets {}:
+                            game = the selected game"""
+        function_llm_prompt = """You are analyzing a conversation in {game} to determine if any in-game actions should be triggered. 
+                                Based on the recent dialogue, call the appropriate functions to execute actions. 
+                                If no actions are needed, do not call any functions."""
+        return ConfigValueString("function_llm_prompt","Tool Calling LLM Prompt",description,function_llm_prompt,[PromptDefinitions.PromptChecker(PromptDefinitions.ALLOWED_PROMPT_VARIABLES_FUNCTION_LLM)])
+    
+    @staticmethod
+    def get_stt_prompt_fallout4_config_value() -> ConfigValue:
+        description = """Static vocabulary to help Whisper recognize Fallout 4 terms.
+                        Dynamic vocabulary (proper nouns from conversation) is added automatically.
+                        Keep under 500 chars - dynamic vocab adds more. Total limit ~900 chars."""
+        default_prompt = """Vault-Tec, Nuka-Cola, Commonwealth, wasteland, caps, RadAway, Stimpak, Brotherhood of Steel, Institute, Railroad, Minutemen, synth, deathclaw, Diamond City, Goodneighbor, Sanctuary Hills, Preston Garvey, Nick Valentine, Piper, Cait, Curie, Codsworth, Dogmeat, MacCready, Paladin Danse, Hancock, Deacon, Prydwen, Vertibird"""
+        return ConfigValueString("stt_prompt_fallout4", "Fallout 4 STT Vocabulary", description, default_prompt)
+    
+    @staticmethod
+    def get_stt_prompt_skyrim_config_value() -> ConfigValue:
+        description = """Static vocabulary to help Whisper recognize Skyrim terms.
+                        Dynamic vocabulary (proper nouns from conversation) is added automatically.
+                        Keep under 500 chars - dynamic vocab adds more. Total limit ~900 chars."""
+        default_prompt = """Skyrim, Tamriel, Whiterun, Solitude, Riften, Windhelm, Markarth, Dragonborn, Dovahkiin, Thu'um, Fus Ro Dah, Jarl, Thane, septim, skooma, Companions, Thieves Guild, Dark Brotherhood, Stormcloaks, Imperials, Thalmor, Greybeards, Alduin, Paarthurnax, Lydia, Serana, draugr, dragon"""
+        return ConfigValueString("stt_prompt_skyrim", "Skyrim STT Vocabulary", description, default_prompt)

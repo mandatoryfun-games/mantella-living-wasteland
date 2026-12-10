@@ -1,0 +1,2 @@
+Mantella server for The Living Wasteland, built from commit b7381b9 of 2026-12-10: a modified version of Mantella (https://github.com/art-from-the-machine/Mantella).
+Licensed under the GNU AGPL-3.0 (LICENSE). These Python files are its source.
