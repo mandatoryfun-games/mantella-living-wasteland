@@ -1,0 +1,19 @@
+{
+    "identifier": "mantella_npc_vision",
+    "name": "Vision",
+    "description": "Look at what the player sees. ONLY use this when the player has explicitly asked you to look at something. Never on your own initiative, never out of curiosity, and never to check surroundings - you are in VR and the screenshot is often a menu or an empty view, and describing it makes you sound like you are seeing things that are not there.",
+    "key": "Vision",
+    "prompt": "When the player asks you to look at something, reply with exactly '{key}:' and nothing else \u2014 do not describe what you see, the image is sent to you on the next turn. Only use this when the player explicitly asks you to look \u2014 never on your own initiative.",
+    "allowed_games": [
+        "skyrim",
+        "fallout4"
+    ],
+    "requires_response": false,
+    "suppress_response": true,
+    "is-interrupting": false,
+    "allow_repeat": true,
+    "one-on-one": true,
+    "multi-npc": true,
+    "radiant": false,
+    "mantella_internal": true
+}

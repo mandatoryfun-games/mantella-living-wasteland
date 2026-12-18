@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "model_table.schema.json",
+  "title": "Mantella model table (data/model_table.json)",
+  "description": "Which model answers which kind of call, and on which server. The one place models and their servers are set (src/model_table.py).",
+  "type": "object",
+  "required": ["dialogue"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "dialogue": {
+      "$ref": "#/$defs/clientEntry",
+      "required": ["model"],
+      "description": "Everyone else, and what every spoken entry leaves out. Its api is the main service; api, fallback_context_size and params apply at the next server start."
+    },
+    "follower": {"$ref": "#/$defs/entry", "description": "One-on-one with a companion."},
+    "group": {"$ref": "#/$defs/entry", "description": "More than one NPC."},
+    "combat": {"$ref": "#/$defs/entry", "description": "Anyone in the conversation fighting."},
+    "pilot": {"$ref": "#/$defs/entry", "description": "The vertibird pilot's own replies."},
+    "summary": {"$ref": "#/$defs/entry", "description": "Summaries, diaries, arcs, rumours. With an api of its own: summaries go only there, and are skipped if it cannot be reached."},
+    "recall": {"$ref": "#/$defs/entry", "description": "The player asks for a recap of past conversations."},
+    "memory": {"$ref": "#/$defs/entry", "description": "Memory graph extraction. No model = switched off."},
+    "vision": {"$ref": "#/$defs/clientEntry", "description": "Describing what the player sees. No model = the main model looks, with dialogue's settings. Applied at the next server start."},
+    "function": {"$ref": "#/$defs/clientEntry", "description": "Tool calling. No model = the main model calls tools. Applied at the next server start."},
+    "npc": {
+      "type": "object",
+      "description": "Per character, by name: their own model and settings.",
+      "additionalProperties": {"$ref": "#/$defs/npc"}
+    }
+  },
+  "patternProperties": {
+    "^_": {"description": "Notes (_about) and the file's format version (_version)."}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "not": {"pattern": "://"},
+      "description": "The model's name as its server knows it, e.g. google/gemma-4-31b-it. A server address goes in api."
+    },
+    "settings": {
+      "max_tokens": {"type": "integer", "minimum": 1},
+      "temperature": {"type": "number", "minimum": 0, "maximum": 2},
+      "top_p": {"type": "number", "exclusiveMinimum": 0, "maximum": 1}
+    },
+    "entry": {
+      "type": "object",
+      "properties": {
+        "model": {"$ref": "#/$defs/model"},
+        "api": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The server: a service name (OpenRouter, OpenAI, KoboldCpp, textgenwebui) or an OpenAI-compatible address such as http://localhost:5001/v1. Left out = dialogue's (spoken entries) or the main service."
+        },
+        "key_file": {"type": "string", "minLength": 1, "description": "The file holding this server's key, next to GPT_SECRET_KEY.txt. Left out = the main key."},
+        "max_tokens": {"$ref": "#/$defs/settings/max_tokens"},
+        "temperature": {"$ref": "#/$defs/settings/temperature"},
+        "top_p": {"$ref": "#/$defs/settings/top_p"}
+      },
+      "additionalProperties": false
+    },
+    "clientEntry": {
+      "type": "object",
+      "description": "An entry a model client is built from: an entry, plus the model's token limit and the settings every request carries.",
+      "properties": {
+        "model": {"$ref": "#/$defs/model"},
+        "api": {"$ref": "#/$defs/entry/properties/api"},
+        "key_file": {"$ref": "#/$defs/entry/properties/key_file"},
+        "max_tokens": {"$ref": "#/$defs/settings/max_tokens"},
+        "temperature": {"$ref": "#/$defs/settings/temperature"},
+        "top_p": {"$ref": "#/$defs/settings/top_p"},
+        "fallback_context_size": {"type": "integer", "minimum": 1024, "description": "The token limit Mantella keeps prompts under when it does not know the model's own (OpenRouter's model list gives the real one for its models). Default 4096."},
+        "params": {"type": "object", "description": "Sent with every request on this client, as the provider documents them, e.g. {\"max_tokens\": 250, \"stop\": [\"#\"], \"extra_body\": {\"provider\": {\"zdr\": true}}}."}
+      },
+      "additionalProperties": false
+    },
+    "npc": {
+      "type": "object",
+      "properties": {
+        "model": {"$ref": "#/$defs/model"},
+        "max_tokens": {"$ref": "#/$defs/settings/max_tokens"},
+        "temperature": {"$ref": "#/$defs/settings/temperature"},
+        "top_p": {"$ref": "#/$defs/settings/top_p"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

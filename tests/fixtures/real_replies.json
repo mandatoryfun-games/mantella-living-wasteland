@@ -1,0 +1,4414 @@
+{
+ "_about": "Real replies out of the Mantella log, into a test fixture.",
+ "replies": [
+  {
+   "when": "2026-09-30 20:46:57",
+   "names": [],
+   "text": "Top of the mornin' to ya, Sebastian. Just got back to Sanctuary, feelin' a bit knackered, so I think I'll ditch the armour for now, [remove: armour]. Time to get comfy, I suppose. Think I'll slip into somethin' a bit more relaxing, like me Red Dress, [wear: Red Dress]. Now, that's more like it, bloody hell, it's good to be back in somethin' that doesn't weigh a ton."
+  },
+  {
+   "when": "2026-09-30 22:47:57",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Fine, I'll put my Red Leather Trench Coat back on. [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-09-30 22:50:23",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Fine, I'll put the damn trench coat on, no need to yell about it. [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-09-30 22:53:47",
+   "names": [],
+   "text": "Fine, I'll put the trench coat on, happy now? [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-09-30 22:53:57",
+   "names": [],
+   "text": "Finally, can we just relax now? [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-09-30 23:10:53",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [wear: Valentine's Trench Coat] [wear: Worn Fedora] Alright, back on the road, let's move out."
+  },
+  {
+   "when": "2026-10-02 18:09:59",
+   "names": [],
+   "text": "[remove: armour] [wear: Red Leather Trench Coat] Ah, nice and quiet now, and it's coming down outside, glad I've got my Red Leather Trench Coat to keep me dry."
+  },
+  {
+   "when": "2026-10-02 18:11:47",
+   "names": [],
+   "text": "Sounds like our ride's here, glad we're heading to Starlight Drive-In, it's always good to see how the settlement's doing. [remove: Red Leather Trench Coat] [wear: Combat Armor Chest Piece] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Right Leg] [wear: Combat Armor Helmet]"
+  },
+  {
+   "when": "2026-10-02 18:49:54",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: I'm going to change into something a bit more comfortable, this armour's been on me for a while. [remove: Combat Armor Helmet] [remove: Combat Armor Chest Piece] [remove: Combat Armor Left Arm] [remove: Combat Armor Right Arm] [remove: Combat Armor Left Leg] [remove: Combat Armor Right Leg] [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-10-02 18:57:28",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [remove: armour] Wait, no, I'm not going to put it back on, I just got comfortable."
+  },
+  {
+   "when": "2026-10-02 19:00:43",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Fine, but this is ridiculous. [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-10-02 19:01:21",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Fine, happy now? [wear: Combat Armor Chest Piece] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Right Leg]"
+  },
+  {
+   "when": "2026-10-02 19:03:08",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Time to hit the road, I suppose. [wear: Combat Armor Right Leg] [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Leg] [remove: Red Leather Trench Coat] Now that I've got my armour back on, I'm ready to go, what's the plan, Pilot?"
+  },
+  {
+   "when": "2026-10-02 19:06:43",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Sebastian, calm down, what's wrong with you? I am too wearing my trench coat, [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Leg] [wear: Combat Armor Left Leg] fine, I'll put my armour back on, happy now?"
+  },
+  {
+   "when": "2026-10-02 19:59:31",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [wear: Red Leather Trench Coat] Ah, guess I timed that perfectly, putting my coat back on just as the rain starts."
+  },
+  {
+   "when": "2026-10-02 23:00:57",
+   "names": [],
+   "text": "[remove: armour] Ah, finally, Spectacle Island, and on a gloomy day like today, it's good to be indoors."
+  },
+  {
+   "when": "2026-10-02 23:01:55",
+   "names": [],
+   "text": "Not much, just been laying low, enjoying the peace and quiet here at Spectacle Island. [remove: armour] Feels good to shed this heavy gear, don't need it here anyway."
+  },
+  {
+   "when": "2026-10-02 23:02:18",
+   "names": [],
+   "text": "[remove: armour] Yeah, don't need it here anyway, this place is solid, feels safe."
+  },
+  {
+   "when": "2026-10-02 23:03:23",
+   "names": [],
+   "text": "It's coming down pretty hard out there, glad to be under a roof. [remove: armour]"
+  },
+  {
+   "when": "2026-10-02 23:03:41",
+   "names": [],
+   "text": "Sounds like some haggling going on over there, doesn't seem too serious though. [remove: armour]"
+  },
+  {
+   "when": "2026-10-02 23:05:17",
+   "names": [],
+   "text": "[remove: armour] Finally got a chance to ditch this heavy stuff."
+  },
+  {
+   "when": "2026-10-02 23:06:23",
+   "names": [],
+   "text": "[remove: armour] Now that's a bit more like it."
+  },
+  {
+   "when": "2026-10-02 23:07:02",
+   "names": [],
+   "text": "[remove: armour] Nice to feel a bit lighter in here."
+  },
+  {
+   "when": "2026-10-02 23:08:05",
+   "names": [],
+   "text": "[remove: armour] Been a while since I could relax like this."
+  },
+  {
+   "when": "2026-10-02 23:10:03",
+   "names": [],
+   "text": "[remove: armour] Ah, nice to unwind, and some tunes would be great right about now."
+  },
+  {
+   "when": "2026-10-02 23:10:11",
+   "names": [],
+   "text": "[remove: armour] Nice to finally shed this gear, feels like I can breathe a bit easier now."
+  },
+  {
+   "when": "2026-10-02 23:13:01",
+   "names": [],
+   "text": "[remove: armour] Now that's better, been wearing that thing all day."
+  },
+  {
+   "when": "2026-10-02 23:13:19",
+   "names": [],
+   "text": "This Minuteman getup, it's not my usual gear, but it's what I've got on now. [remove: armour]"
+  },
+  {
+   "when": "2026-10-02 23:13:33",
+   "names": [],
+   "text": "[remove: armour] Like I said, this Minuteman Outfit is what I've got on, and it's a lot lighter without all that extra armour."
+  },
+  {
+   "when": "2026-10-02 23:13:50",
+   "names": [],
+   "text": "Prudence is still going strong up there, sounds like she's really belting it out. [remove: armour]"
+  },
+  {
+   "when": "2026-10-02 23:14:03",
+   "names": [],
+   "text": "[remove: armour] Great, that's a lot better, don't need all that heavy gear while we're just hanging out here. Sounds like Prudence is doing a great job with that Peggy Lee song, nice and smooth."
+  },
+  {
+   "when": "2026-10-02 23:14:34",
+   "names": [],
+   "text": "Music's nice, been a while since I just got to sit back and listen to something like this. [remove: armour]"
+  },
+  {
+   "when": "2026-10-02 23:19:33",
+   "names": [],
+   "text": "Night's settled in, feels cozy in here with the music and all. [remove: armour]"
+  },
+  {
+   "when": "2026-10-02 23:20:52",
+   "names": [],
+   "text": "Prudence has got a whole set list going, guess we're in for a treat. [remove: armour]"
+  },
+  {
+   "when": "2026-10-02 23:22:02",
+   "names": [],
+   "text": "The Hunting Rifle's feeling a bit heavy, been holding it for a while now. [remove: armour]"
+  },
+  {
+   "when": "2026-10-03 19:33:04",
+   "names": [],
+   "text": "I'm just going to put my laser away, been carrying it around all day. [remove: Laser] Now, where were we? Ah yes, Sanctuary, it's really become a great place to live, isn't it?"
+  },
+  {
+   "when": "2026-10-03 19:39:11",
+   "names": [],
+   "text": "Let me just put my lab coat back on, [wear: Vault-Tec Lab Coat] and I'll come with you, where are you off to, Sebastian?"
+  },
+  {
+   "when": "2026-10-04 17:57:21",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: Travel gear? This dress is plenty for a ride in the air! [wear: Combat Armor Chest Piece] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Right Leg] [wear: Combat Armor Helmet] There, happy now? I'm ready to shoot anything that looks at us funny."
+  },
+  {
+   "when": "2026-10-04 19:42:26",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [wear: Combat Armor Helmet] [wear: Combat Armor Chest Piece] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Right Leg] Fine, but you better have a damn good reason for making me get dressed again."
+  },
+  {
+   "when": "2026-10-05 20:29:12",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: Institute synths? I thought we scrapped the whole lot of them!Cait: Doesn't matter where they're from, they're still target practice! [remove: armour]Pilot Hayes: I'll keep the engines hot in case we need to pull a fast one!"
+  },
+  {
+   "when": "2026-10-06 10:23:01",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: thinking] Nick Valentine: Rain or no rain, that song's a real mood killer. [sigh] Makes the whole place feel like a funeral parlor."
+  },
+  {
+   "when": "2026-10-06 10:23:32",
+   "names": [
+    "Nick Valentine",
+    "Brenda Shale",
+    "Hamilton Gatlin"
+   ],
+   "text": "Nick Valentine: [mood: thinking] Still, the atmosphere around here is thick enough to cut with a knife. People aren't exactly singing along with Prudence. Brenda Shale: [mood: tired] [sigh] I've noticed. Everyone's just grumpy, no matter how many walls we build. Hamilton Gatlin: [mood: neutral] It's an island. We're stuck with each other, for better or worse."
+  },
+  {
+   "when": "2026-10-06 10:24:04",
+   "names": [
+    "Brenda Shale"
+   ],
+   "text": "Brenda Shale: [mood: tired] I just wish we had something new to sell. Same old scrap and armor every day."
+  },
+  {
+   "when": "2026-10-06 10:25:39",
+   "names": [
+    "Brenda Shale"
+   ],
+   "text": "[mood: neutral] Brenda Shale: I'm not sure any amount of cheer can fix the smell of salt and rust."
+  },
+  {
+   "when": "2026-10-06 10:37:22",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] It's a nice day, but this place feels a bit grim lately. Plenty of water and power, but the folks here look like they've got a cloud hanging over their heads."
+  },
+  {
+   "when": "2026-10-06 10:38:18",
+   "names": [
+    "Maxine Greer"
+   ],
+   "text": "[mood: neutral] Maxine Greer: Prudence has a voice like a dream, but it doesn't change the fact that we're stuck on a rock. [sigh] I'd give anything to hear some Uranium Rock on the radio right now."
+  },
+  {
+   "when": "2026-10-06 10:38:53",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: amused] I can see it now. A bunch of tired settlers waking up to a wall of noise. [chuckle]"
+  },
+  {
+   "when": "2026-10-06 10:49:36",
+   "names": [
+    "Hamilton Gatlin",
+    "Sybil Cooke"
+   ],
+   "text": "Hamilton Gatlin: [mood: neutral] I've been checking on the gourds, they're doing alright, but I'm not sure how much longer we can keep them healthy with the weather we've been having. Sybil Cooke: [mood: concerned] The corn's been struggling too, all this overcast skies aren't doing it any good, we need some sunlight soon."
+  },
+  {
+   "when": "2026-10-06 10:50:01",
+   "names": [
+    "Bea Stern",
+    "Pilot Hayes",
+    "Hamilton Gatlin",
+    "Sybil Cooke"
+   ],
+   "text": "[mood: concerned] Bea Stern: We can't afford to lose any more crops, not with the Spectacle Hauler's next shipment still unpredictable. Pilot Hayes: [mood: neutral] I've been keeping an eye on the skies, waiting for them to arrive, hopefully they'll bring some seeds or equipment to help us out. Hamilton Gatlin: [mood: somber] If they don't, we'll have to get creative with what we have, maybe Sybil's got some ideas on how to make do. Sybil Cooke: [mood: thinking] Actually, I was thinking of trying out a new irrigation system, see if that helps conserve water and get the crops back on track."
+  },
+  {
+   "when": "2026-10-06 11:11:24",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: irritated] Bloody hell, look at that sky. It's the kind of grey that makes you want to punch a hole right through the damn clouds."
+  },
+  {
+   "when": "2026-10-06 11:12:14",
+   "names": [
+    "Leila Flint"
+   ],
+   "text": "[mood: neutral] Leila Flint: Walls don't do much for the mood around here. Everyone's acting like they've just woken up from a nightmare."
+  },
+  {
+   "when": "2026-10-06 11:12:48",
+   "names": [
+    "Leila Flint"
+   ],
+   "text": "[mood: neutral] Leila Flint: Lights won't fix everything. People are just tired of the same four walls and the same faces."
+  },
+  {
+   "when": "2026-10-06 11:13:21",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Now you're talking. I've got a bottle of bourbon right here if you're feeling desperate enough. [use: Bourbon]"
+  },
+  {
+   "when": "2026-10-06 11:13:57",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Rotting gourds? [chuckle] Give me a drink and I'll show you how to make a real mess of a garden."
+  },
+  {
+   "when": "2026-10-06 11:14:42",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: A row? I live for a row! But I'll take the drink first. [use: Bourbon]"
+  },
+  {
+   "when": "2026-10-06 11:22:31",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Aye, provided we don't let the same idiots pick the songs. I'm not spending my night listening to some soft-hearted ballads while I'm trying to drink."
+  },
+  {
+   "when": "2026-10-06 11:23:59",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: [chuckle] Still, I'll give it to the singer. She's actually got some grit to her voice."
+  },
+  {
+   "when": "2026-10-06 11:25:01",
+   "names": [
+    "Imogene Slade"
+   ],
+   "text": "Imogene Slade: [mood: friendly] Well, as long as you're looking. I wonder if the Hauler brought anything besides the usual junk today..."
+  },
+  {
+   "when": "2026-10-06 11:25:50",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: amused] Now that's what I call a voice. Makes this whole rock feel a bit more like a home."
+  },
+  {
+   "when": "2026-10-06 11:26:06",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Beats the hell out of listenin' to the wind howl. [use: Bourbon]"
+  },
+  {
+   "when": "2026-10-06 11:26:17",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: amused] Nick Valentine: [chuckle] Stranded? With a bar, a singer, and a few dozen friends? I've had worse Friday nights."
+  },
+  {
+   "when": "2026-10-06 11:26:37",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: amused] [use: Beer] Poor bastard. Sounds like he's just waitin' for a ride."
+  },
+  {
+   "when": "2026-10-06 11:26:50",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] Somerville Place, eh? That's a long trip just to deliver a few cans of fuel."
+  },
+  {
+   "when": "2026-10-06 11:27:07",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: confident] I've got a few on me. [give: Fusion Core]"
+  },
+  {
+   "when": "2026-10-06 11:27:25",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [give: Fusion Core] Here. Get that bird movin' before the rain washes us all away."
+  },
+  {
+   "when": "2026-10-06 11:27:34",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: friendly] No worries. Just make sure he doesn't crash it into a mountain this time."
+  },
+  {
+   "when": "2026-10-06 11:33:22",
+   "names": [],
+   "text": "[mood: friendly] Hey, Sebastian. [chuckle] It's a damn miserable night to be out in the rain, isn't it?"
+  },
+  {
+   "when": "2026-10-06 11:33:37",
+   "names": [],
+   "text": "[mood: happy] You're not kidding. [chuckle] Beats standing out there getting soaked to the bone."
+  },
+  {
+   "when": "2026-10-06 11:39:45",
+   "names": [
+    "Lloyd Penn"
+   ],
+   "text": "[mood: neutral] Lloyd Penn: Soil's fine. Just needs a bit of tending."
+  },
+  {
+   "when": "2026-10-06 11:40:39",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: happy] Cait: Now we're talkin'! Make it a double, or I might actually have to start listenin' to the singing."
+  },
+  {
+   "when": "2026-10-06 11:40:58",
+   "names": [],
+   "text": "[mood: friendly]Cait: Beer it is. Cheers!"
+  },
+  {
+   "when": "2026-10-06 11:41:39",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Home? [chuckle] This rock's barely a home, but it's a hell of a lot better than a cage."
+  },
+  {
+   "when": "2026-10-06 11:44:15",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: amused] [chuckle] Now that was a proper way to wake up. Beats the hell out of a morning alarm."
+  },
+  {
+   "when": "2026-10-06 11:44:25",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: amused] Nick Valentine: [chuckle] Give it a rest, Cait. You're just itching for a fight before breakfast."
+  },
+  {
+   "when": "2026-10-06 11:44:32",
+   "names": [],
+   "text": "[mood: confident]Cait: Finally. I'm sick of lookin' at this rock."
+  },
+  {
+   "when": "2026-10-06 11:44:41",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: confident] I'm already set. Let's get this bird in the air."
+  },
+  {
+   "when": "2026-10-06 11:45:02",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: irritated] [sigh] You're kidding. My boots are gonna be soaked."
+  },
+  {
+   "when": "2026-10-06 11:45:21",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: irritated] Fine. But if I get a blister, I'm blaming you."
+  },
+  {
+   "when": "2026-10-06 11:45:57",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: friendly] Sounds like a plan. It'll be good to see how the folks there are holding up."
+  },
+  {
+   "when": "2026-10-06 11:46:13",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: confident] A long walk, but a straight shot. Let's get moving."
+  },
+  {
+   "when": "2026-10-06 11:58:43",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: surprised] What's all this then? A bit of a shopping trip?"
+  },
+  {
+   "when": "2026-10-06 12:10:13",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: neutral] Nick Valentine: Not much of a conversation starter, is it?"
+  },
+  {
+   "when": "2026-10-06 12:10:31",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: amused] Nick Valentine: Well, he ain't wrong. I can practically feel the rust creeping up my legs just standing here."
+  },
+  {
+   "when": "2026-10-06 12:11:13",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: relieved] Cait: Finally. [remove: armour] I'm dying to get out of this tin can. [wear: Red Dress] Much better."
+  },
+  {
+   "when": "2026-10-06 12:11:22",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: irritated] Cait: [remove: armour] [wear: Red Dress] Great. More time spent staring at the mud."
+  },
+  {
+   "when": "2026-10-06 12:11:36",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: happy] Now we're talking. I could use a drink."
+  },
+  {
+   "when": "2026-10-06 12:11:44",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: amused] [chuckle] You're starting to sound like me."
+  },
+  {
+   "when": "2026-10-06 12:11:54",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Careful, Nick. He might start charging us for the detective work."
+  },
+  {
+   "when": "2026-10-06 12:12:54",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: happy] Cait: Now that's what I call a fair deal!"
+  },
+  {
+   "when": "2026-10-06 12:13:54",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: happy] That's my favorite thing about you!"
+  },
+  {
+   "when": "2026-10-06 12:15:25",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: happy] About time! [use: Bourbon]"
+  },
+  {
+   "when": "2026-10-06 12:15:37",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: happy] Tastes like heaven compared to swamp water!"
+  },
+  {
+   "when": "2026-10-06 12:16:05",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [use: Beer] Don't tell me what to do. [mood: amused]"
+  },
+  {
+   "when": "2026-10-06 12:16:15",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: happy] Cheers!"
+  },
+  {
+   "when": "2026-10-06 12:17:07",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: I'm on it! [use: Beer]"
+  },
+  {
+   "when": "2026-10-06 12:20:01",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Finally! I was starting to think this place was too damn quiet. [wear: Militia Hat] Nick Valentine: And here I was thinking we might actually get a full night's sleep. Guess the neighborhood's gone to the dogs."
+  },
+  {
+   "when": "2026-10-06 12:20:35",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: About damn time! [wear: Militia Hat] Get some of this lead in their faces! Nick Valentine: Air support, eh? Hope they're fast, because we've got a real party crashing the gates!"
+  },
+  {
+   "when": "2026-10-06 12:28:12",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] Probably just some rusted scrap and a few teeth, but it's worth a look. Better than nothing."
+  },
+  {
+   "when": "2026-10-06 12:33:57",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: What's wrong with this? I'm perfectly comfortable! [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Leg] [wear: Combat Armor Left Leg] Fine, if you're gonna be a stickler about it. There, happy now?"
+  },
+  {
+   "when": "2026-10-06 22:18:37",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: irritated] Cait: [remove: armour] [wear: Sequin Dress] Bloody right it is. I'm sick of feelin' like a tin can in this damp hellhole."
+  },
+  {
+   "when": "2026-10-06 22:19:00",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: [remove: armour] Finally. This dress is a hell of a lot better than clanking around in metal."
+  },
+  {
+   "when": "2026-10-06 22:19:15",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: amused] Nick Valentine: You always did have a flair for the dramatic, Cait. Where'd you even find a dress like that in the middle of a wasteland?"
+  },
+  {
+   "when": "2026-10-06 22:19:38",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Found it, stole it, doesn't matter. It looks great, doesn't it?"
+  },
+  {
+   "when": "2026-10-06 22:21:14",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: amused] [chuckle] Well, I'll be. You're a regular gentleman, aren't you?"
+  },
+  {
+   "when": "2026-10-06 22:21:23",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: Tell me about it. I can actually breathe for once."
+  },
+  {
+   "when": "2026-10-06 22:22:28",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: amused] Shut it, Nick!"
+  },
+  {
+   "when": "2026-10-06 22:22:44",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: amused] [chuckle] He's just jealous he can't pull off a dress."
+  },
+  {
+   "when": "2026-10-06 22:23:07",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: amused] A hat? What am I, goin' to a garden party?"
+  },
+  {
+   "when": "2026-10-06 22:25:33",
+   "names": [
+    "Pilot Oakes"
+   ],
+   "text": "Pilot Oakes: [mood: neutral] Fuel's looking good, thanks to you, Sebastian. Vertibird's all set."
+  },
+  {
+   "when": "2026-10-06 22:28:08",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [wear: Combat Armor Helmet, Combat Armor Chest Piece, Combat Armor Left Arm, Combat Armor Right Arm, Combat Armor Left Leg, Combat Armor Right Leg] Ah, finally, something a bit more practical."
+  },
+  {
+   "when": "2026-10-06 22:31:25",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [remove: armour] Ah, that's much better. Now, what's all this about Eve? You're not exactly filled with details, Sebastian."
+  },
+  {
+   "when": "2026-10-06 22:41:26",
+   "names": [],
+   "text": "[mood: amused]"
+  },
+  {
+   "when": "2026-10-06 22:47:44",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: amused] Cait: This place is too damn quiet. I'm startin' to get an itch in my trigger finger."
+  },
+  {
+   "when": "2026-10-06 22:47:51",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: thinking] Nick Valentine: I'm still thinking about that promise I made to Kenji. We really ought to get back to Acadia and settle the matter of his daughter once and for all."
+  },
+  {
+   "when": "2026-10-06 22:47:58",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: friendly] Cait: Morning. Hope you've got something more exciting planned than staring at the walls."
+  },
+  {
+   "when": "2026-10-06 22:48:09",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] That promise to Kenji. I told him I'd get a definitive answer on whether Kasumi is a synth or not. I reckon a trip back to Acadia is the only way to settle it."
+  },
+  {
+   "when": "2026-10-06 22:51:56",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: amused] What's with the face? You look like you've just seen a ghost."
+  },
+  {
+   "when": "2026-10-06 22:59:26",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [wear: Combat Armor Chest Piece] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Right Leg] [wear: Combat Armor Helmet] Who said I was goin' in a dress, you berk? I'm not lookin' to get my sequins stained with ghoul guts."
+  },
+  {
+   "when": "2026-10-06 23:11:44",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: neutral] Nick Valentine: Northwest, eh? Sounds like a plan."
+  },
+  {
+   "when": "2026-10-06 23:11:52",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: neutral] Cait: Right behind ya."
+  },
+  {
+   "when": "2026-10-06 23:12:01",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] Hope the rain lets up before we hit the coast. [sigh]"
+  },
+  {
+   "when": "2026-10-06 23:12:11",
+   "names": [],
+   "text": "[mood: irritated]"
+  },
+  {
+   "when": "2026-10-06 23:12:28",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: neutral] Fair point. My internal map might be a bit rusty."
+  },
+  {
+   "when": "2026-10-06 23:13:22",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: confident] Finally! Something worth shootin'."
+  },
+  {
+   "when": "2026-10-06 23:16:04",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: irritated] Get this bug off me!"
+  },
+  {
+   "when": "2026-10-06 23:18:14",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] Could be raiders, or maybe some poor soul just having a very bad day."
+  },
+  {
+   "when": "2026-10-06 23:18:51",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: confident] About time! I was startin' to think we'd never get to shoot somethin'!"
+  },
+  {
+   "when": "2026-10-06 23:22:18",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] This place looks like a real dump, even by wasteland standards."
+  },
+  {
+   "when": "2026-10-06 23:23:05",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: Just the usual waste of space! [use: Bourbon] Let's clear 'em out!"
+  },
+  {
+   "when": "2026-10-06 23:27:05",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: Just a few bits of armor and that plasma rifle you spotted. [give: Plasma Infused Automatic Combat Rifle]"
+  },
+  {
+   "when": "2026-10-06 23:27:14",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: amused] Galita? Who the hell is Galita? I'm right here, you daft bastard!"
+  },
+  {
+   "when": "2026-10-06 23:27:23",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: irritated] I ain't carryin' any for you, you berk! I'm barely keepin' enough for myself."
+  },
+  {
+   "when": "2026-10-06 23:28:46",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: confident] Nick Valentine: Then we've found the party."
+  },
+  {
+   "when": "2026-10-06 23:29:02",
+   "names": [],
+   "text": "[mood: confident]"
+  },
+  {
+   "when": "2026-10-06 23:29:28",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] Hard to tell from here. Could be raiders, could be synths."
+  },
+  {
+   "when": "2026-10-06 23:33:26",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: relieved] Glad that's sorted. I was starting to worry we'd be here all night."
+  },
+  {
+   "when": "2026-10-06 23:43:40",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: thinking] Quiet. Something's not right."
+  },
+  {
+   "when": "2026-10-06 23:43:49",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: suspicious] I hear it too. Some kind of scratching."
+  },
+  {
+   "when": "2026-10-06 23:49:27",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "Nick Valentine: [mood: neutral] Finally, a chance to put my feet up."
+  },
+  {
+   "when": "2026-10-06 23:58:40",
+   "names": [
+    "Eleanor Sapp"
+   ],
+   "text": "Eleanor Sapp: [mood: worried] Water's getting a bit thin. We might have to start rationing if the pumps don't pick up soon."
+  },
+  {
+   "when": "2026-10-06 23:59:29",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: irritated] Cait: Stop lookin' at me like that, I'm just sayin' it. [sigh] Someone needs to get their arse movin' before we're all shrivelled up like old prunes."
+  },
+  {
+   "when": "2026-10-06 23:59:44",
+   "names": [
+    "Eleanor Sapp"
+   ],
+   "text": "[mood: neutral] Eleanor Sapp: We'll do our best with what we've got. It's not like we can make rain happen."
+  },
+  {
+   "when": "2026-10-07 00:05:15",
+   "names": [
+    "Nick Valentine"
+   ],
+   "text": "[mood: thinking] Nick Valentine: I was looking at the inventory in the armor shop yesterday. Seems like we're getting a bit short on the heavy-duty plating."
+  },
+  {
+   "when": "2026-10-07 00:16:30",
+   "names": [
+    "Curie"
+   ],
+   "text": "[mood: thinking] Curie: I have been reviewing the medical inventory again, and I fear we are becoming quite low on high-grade adhesives for the clinic's equipment."
+  },
+  {
+   "when": "2026-10-07 00:16:58",
+   "names": [
+    "Curie"
+   ],
+   "text": "[mood: thinking] Curie: I would be more than happy to assist in the gathering, but my primary focus must remain on the patients here in Sanctuary."
+  },
+  {
+   "when": "2026-10-07 00:18:17",
+   "names": [
+    "Cait"
+   ],
+   "text": "[mood: sarcastic] Cait: Oh, look at you, playin' the big hero. I'm not bein' mean, I'm bein' honest! [chuckle]"
+  },
+  {
+   "when": "2026-10-07 00:19:23",
+   "names": [
+    "Curie"
+   ],
+   "text": "[mood: puzzled] Curie: I am not entirely certain I understand. You wish for me to utilize profanity in my discourse?"
+  },
+  {
+   "when": "2026-10-07 00:20:53",
+   "names": [
+    "Curie"
+   ],
+   "text": "Curie: [mood: thinking] Oh! You wish for me to provide a descriptor for her. Cait, you are a most stubborn and abrasive woman."
+  },
+  {
+   "when": "2026-10-07 00:22:34",
+   "names": [
+    "Curie"
+   ],
+   "text": "Curie: [mood: thinking] I believe the garden plot for the mutated corn is showing a significant increase in growth rates today."
+  },
+  {
+   "when": "2026-10-07 00:24:03",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: neutral] What now?"
+  },
+  {
+   "when": "2026-10-07 00:25:56",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [remove: Ushanka Hat] Get this bloody thing off me before I use it to mop up some raider's brains!"
+  },
+  {
+   "when": "2026-10-07 00:26:33",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [give: Ushanka Hat] Here, take the damn thing before I change my mind and shove it down someone's throat."
+  },
+  {
+   "when": "2026-10-07 00:28:26",
+   "names": [],
+   "text": "[mood: friendly] [chuckle] It is actually Curie, Sebastian, but I shall overlook it this time. I am glad we could have a bit of fun with Cait."
+  },
+  {
+   "when": "2026-10-07 00:28:37",
+   "names": [],
+   "text": "[mood: puzzled] I am sorry, but I do not understand. What do you mean by \"now\"?"
+  },
+  {
+   "when": "2026-10-07 00:28:48",
+   "names": [],
+   "text": "[mood: friendly] Indeed she is. It is quite peaceful now that she has departed, is it not?"
+  },
+  {
+   "when": "2026-10-07 00:29:03",
+   "names": [],
+   "text": "[mood: friendly] I agree completely. [chuckle] While her company is certainly stimulating, I find I much prefer it when it is just the two of us."
+  },
+  {
+   "when": "2026-10-07 00:29:10",
+   "names": [],
+   "text": "[mood: happy] Two whole weeks! The thought of exploring the Commonwealth with you again is simply exhilarating."
+  },
+  {
+   "when": "2026-10-07 00:29:31",
+   "names": [],
+   "text": "[mood: happy] I shall begin preparing the medical supplies immediately. We must ensure we have everything required for such a lengthy excursion!"
+  },
+  {
+   "when": "2026-10-07 00:29:39",
+   "names": [],
+   "text": "[mood: concerned] It is indeed very perilous, but we have each other. I shall ensure we are equipped with every necessary medication and stimulant to keep us safe."
+  },
+  {
+   "when": "2026-10-07 00:33:17",
+   "names": [],
+   "text": "[mood: friendly] Very well, Sebastian. I shall see you later then."
+  },
+  {
+   "when": "2026-10-07 11:18:13",
+   "names": [],
+   "text": "[mood: happy] I agree! I have finished my rounds for the day, and the clinic is in perfect order."
+  },
+  {
+   "when": "2026-10-07 11:19:25",
+   "names": [],
+   "text": "[mood: happy] That sounds like a wonderful idea, Sebastian. I could certainly use a break from the clinic [chuckle]. Lead the way!"
+  },
+  {
+   "when": "2026-10-07 11:19:42",
+   "names": [],
+   "text": "[mood: happy] As you wish, Sebastian. [chuckle] I am more than happy to oblige."
+  },
+  {
+   "when": "2026-10-07 11:23:51",
+   "names": [],
+   "text": "[mood: happy] You're being very playful, Sebastian, I like it."
+  },
+  {
+   "when": "2026-10-07 11:30:36",
+   "names": [],
+   "text": "[mood: happy] That sounds like you're enjoying the view, Sebastian."
+  },
+  {
+   "when": "2026-10-07 11:32:26",
+   "names": [],
+   "text": "[mood: grateful] That was truly wonderful, Sebastian. [sigh] I feel completely relaxed."
+  },
+  {
+   "when": "2026-10-07 11:32:51",
+   "names": [],
+   "text": "[mood: happy] That sounds like a lovely idea. I could use a drink after all that!"
+  },
+  {
+   "when": "2026-10-07 11:33:06",
+   "names": [],
+   "text": "Of course, I cannot go to the bar like this! [wear: Flowery Yellow Dress] There, much better."
+  },
+  {
+   "when": "2026-10-07 11:34:47",
+   "names": [],
+   "text": "[mood: friendly] Evening, Sebastian. [chuckle] You look like you've had a long day."
+  },
+  {
+   "when": "2026-10-07 11:35:05",
+   "names": [],
+   "text": "[mood: amused] [chuckle] Just a hunch. You've got that look in your eyes, like you've been hauling the weight of the whole Commonwealth on your shoulders today."
+  },
+  {
+   "when": "2026-10-07 11:35:28",
+   "names": [],
+   "text": "[mood: friendly] Good. I'm glad to hear it [chuckle]. We should enjoy the peace while it lasts, right?"
+  },
+  {
+   "when": "2026-10-07 11:35:45",
+   "names": [],
+   "text": "[mood: friendly] Not much, really. Just enjoying the music and the fact that we've actually got enough food and water to keep everyone happy for once. [chuckle] It's almost too quiet for me; I'm starting to actually miss the chaos."
+  },
+  {
+   "when": "2026-10-07 11:36:27",
+   "names": [],
+   "text": "[mood: amused] [chuckle] He really is. I have to admit, the man's got a voice that actually makes this place feel like a real home and not just a fortified camp."
+  },
+  {
+   "when": "2026-10-07 11:38:12",
+   "names": [],
+   "text": "[mood: friendly] Not much, Sebastian. Just enjoying the sunshine and this... interesting choice of music [chuckle]."
+  },
+  {
+   "when": "2026-10-07 11:38:29",
+   "names": [],
+   "text": "[mood: amused] Not bad? [chuckle] It's a goddamn spectacle. I can't tell if I want to dance or run for cover, but it definitely beats the silence of the wastes."
+  },
+  {
+   "when": "2026-10-07 11:39:06",
+   "names": [],
+   "text": "[mood: amused] Count me in. It'll be good to see if she's still stressing over every little detail [chuckle] or if she's actually learned how to relax."
+  },
+  {
+   "when": "2026-10-07 11:39:20",
+   "names": [],
+   "text": "[mood: friendly] Great. I'll just hang around and keep an eye on things until then. [chuckle]"
+  },
+  {
+   "when": "2026-10-07 11:40:01",
+   "names": [],
+   "text": "[mood: amused] Man, the guy's really committing to the role, isn't he? [chuckle]"
+  },
+  {
+   "when": "2026-10-07 11:40:13",
+   "names": [],
+   "text": "[mood: amused] [chuckle] Tell me about it. I think my brain is still waking up, and he's already at full blast."
+  },
+  {
+   "when": "2026-10-07 11:43:18",
+   "names": [],
+   "text": "[mood: friendly] Ready when you are. Just let me know when it's time to head out."
+  },
+  {
+   "when": "2026-10-07 11:44:06",
+   "names": [],
+   "text": "[mood: thinking] Hmm. Maybe Piper? She'd probably love to get a scoop on how the Railroad is doing these days."
+  },
+  {
+   "when": "2026-10-07 11:44:18",
+   "names": [],
+   "text": "[mood: friendly] Sounds like a plan. I'll be right here, trying not to get hypnotized by the music."
+  },
+  {
+   "when": "2026-10-07 11:44:32",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: friendly] Did I hear someone mention my name? I'm always ready for a little field research."
+  },
+  {
+   "when": "2026-10-07 11:44:48",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: happy] I've been itching to get out of here. My notebook is practically begging for some fresh ink."
+  },
+  {
+   "when": "2026-10-07 11:46:29",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: happy] Now this is how I like to travel. Beats walking through radioactive mud any day."
+  },
+  {
+   "when": "2026-10-07 11:47:28",
+   "names": [
+    "Pilot Hayes"
+   ],
+   "text": "Pilot Hayes: [mood: confident] Ah, riding shotgun with the boss. Sounds like a plan to me."
+  },
+  {
+   "when": "2026-10-07 11:51:04",
+   "names": [],
+   "text": "[mood: amused]Pilot Hayes: Oh, look at him go! Just try not to fly us into a skyscraper, yeah?"
+  },
+  {
+   "when": "2026-10-07 11:51:28",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Well, I've seen him fly before, but this is gonna be interesting. Piper, you might want to buckle up, just in case."
+  },
+  {
+   "when": "2026-10-07 11:59:59",
+   "names": [
+    "Desdemona"
+   ],
+   "text": "Desdemona: [mood: neutral] Hello. I see you've managed to find your way back to us."
+  },
+  {
+   "when": "2026-10-07 12:00:47",
+   "names": [
+    "Desdemona"
+   ],
+   "text": "Desdemona: [mood: thinking] If you're referring to the modifications for our communication network, we're still refining the encryption. We can't afford a single leak when we're dealing with the remnants of the Institute's tech."
+  },
+  {
+   "when": "2026-10-07 12:09:46",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: friendly] Fine, fine. Just a few scratches and a whole lot of adrenaline. Thanks for checking."
+  },
+  {
+   "when": "2026-10-07 12:13:32",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: puzzled] I can't tell. What exactly are we looking at?"
+  },
+  {
+   "when": "2026-10-07 12:16:19",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: I'm on it! [use: Cryogenic Grenade] There! Now it's a very expensive ice sculpture!"
+  },
+  {
+   "when": "2026-10-07 12:21:02",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: neutral] Still on high alert, huh? I can't blame you."
+  },
+  {
+   "when": "2026-10-07 12:57:50",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: You don't have to tell me twice. [wear: Ushanka] How's this? Do I look like a mysterious operative from the old world, or just a guy who's really worried about a draft?"
+  },
+  {
+   "when": "2026-10-07 12:58:25",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [wear: Ushanka] Whoops, sorry. My bad. Now, how about this? Do I look like a mysterious operative from the old world, or just a guy who's really worried about a draft?"
+  },
+  {
+   "when": "2026-10-07 12:58:48",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [wear: Ushanka] There! Happy now? I was just making sure the fit was right before I committed to the look. Now, tell me I look like a cold-weather spy."
+  },
+  {
+   "when": "2026-10-07 12:59:52",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [wear: Ushanka] [remove: Newsboy Cap] There! I'm wearing it! My head was just... adjusting to the change in atmosphere. Happy now?"
+  },
+  {
+   "when": "2026-10-07 13:03:19",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: You read my mind. I've been dying to get out of this armor. [remove: armour] [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-10-07 13:05:51",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Look at this place. Seriously, if we keep adding more walls, we're going to need a map just to find the toilets."
+  },
+  {
+   "when": "2026-10-07 13:06:07",
+   "names": [],
+   "text": "[mood: thinking]Piper: Harriet? Last time we spoke, she was pretty stressed about those raiders at Corvega. Did she finally get some good news?"
+  },
+  {
+   "when": "2026-10-07 13:06:23",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: sarcastic] Deacon: [sigh] Raiders. Again. It's like they have a union meeting every morning just to decide who to annoy today."
+  },
+  {
+   "when": "2026-10-07 13:06:30",
+   "names": [],
+   "text": "[mood: confident]Piper: You don't have to ask twice. Let's get moving."
+  },
+  {
+   "when": "2026-10-07 13:07:13",
+   "names": [],
+   "text": "[mood: amused]Deacon: [chuckle] Well, here we are. Hope they've got something better than lukewarm water and a pat on the back waiting for us."
+  },
+  {
+   "when": "2026-10-07 13:07:34",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: thinking] I wonder if Harriet's actually managed to keep this place together since the Corvega mess."
+  },
+  {
+   "when": "2026-10-07 13:07:52",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Leg] [wear: Combat Armor Left Leg] [remove: Red Leather Trench Coat] On it."
+  },
+  {
+   "when": "2026-10-07 13:08:34",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Hey, the wig was a bold choice. It's all about the presentation."
+  },
+  {
+   "when": "2026-10-07 13:11:16",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Tell me about it. I was just starting to enjoy the peace and quiet."
+  },
+  {
+   "when": "2026-10-07 13:11:53",
+   "names": [
+    "Pilot Hayes"
+   ],
+   "text": "Pilot Hayes: [mood: neutral] I've flown over Tenpines Bluff a few times, never had any issues. Hopefully, it's just a routine rescue mission."
+  },
+  {
+   "when": "2026-10-07 13:16:16",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [wear: Red Leather Trench Coat] Ah, that's better. Now, what's going on with Pilot Hayes? Sounds like she's got her hands full."
+  },
+  {
+   "when": "2026-10-07 13:16:55",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: irritated] Great, just what we needed. More Trigger Men and a giant scorpion. This day just keeps getting better."
+  },
+  {
+   "when": "2026-10-07 13:26:26",
+   "names": [
+    "Harriet Dunn"
+   ],
+   "text": "Harriet Dunn: [mood: grateful] That's great to hear, they've come a long way since we first started building this place up. I'm just glad we were able to help out and finish the job."
+  },
+  {
+   "when": "2026-10-07 13:32:22",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] Deacon, you and your love of old music. I'm surprised you don't have a collection of vinyl records hidden away somewhere."
+  },
+  {
+   "when": "2026-10-07 13:35:26",
+   "names": [
+    "Pilot Hayes"
+   ],
+   "text": "Pilot Hayes: [mood: relieved] Well, I think we can all agree that was a long day. Deacon, how's the settlement's inventory looking after that raid?"
+  },
+  {
+   "when": "2026-10-07 13:49:55",
+   "names": [
+    "Harriet Dunn"
+   ],
+   "text": "Harriet Dunn: [mood: amused] [chuckle] Now that's just being cynical."
+  },
+  {
+   "when": "2026-10-07 13:50:05",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: amused] Kim: It's called being realistic. [chuckle]"
+  },
+  {
+   "when": "2026-10-07 13:50:58",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: neutral] Kim: Yes?"
+  },
+  {
+   "when": "2026-10-07 13:51:07",
+   "names": [
+    "Harriet Dunn"
+   ],
+   "text": "[mood: amused] Harriet Dunn: [chuckle] Looks like you've got their attention."
+  },
+  {
+   "when": "2026-10-07 13:51:16",
+   "names": [
+    "Kim"
+   ],
+   "text": "Kim: [mood: friendly] It's doing just fine. Best place in the Commonwealth."
+  },
+  {
+   "when": "2026-10-07 13:51:28",
+   "names": [
+    "Harriet Dunn"
+   ],
+   "text": "[mood: happy] Harriet Dunn: Safe and sound. I can't complain about a thing."
+  },
+  {
+   "when": "2026-10-07 13:53:13",
+   "names": [
+    "Kim"
+   ],
+   "text": "Kim: [mood: amused] Fair point."
+  },
+  {
+   "when": "2026-10-07 13:53:42",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: neutral] Kim: I've bounced around. Didn't stay in one place long enough for it to matter."
+  },
+  {
+   "when": "2026-10-07 13:55:06",
+   "names": [
+    "Harriet Dunn"
+   ],
+   "text": "Harriet Dunn: [mood: confident] Purifier's running smooth as silk. We've got more than enough for everyone."
+  },
+  {
+   "when": "2026-10-07 14:00:45",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: friendly] Piper: It's actually a decent afternoon for once. I might head over to the garden and see if the mutfruits are coming along."
+  },
+  {
+   "when": "2026-10-07 14:06:03",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: True enough. Though I still think a few more turrets wouldn't hurt, just for the peace of mind."
+  },
+  {
+   "when": "2026-10-07 14:06:19",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] Fair point. I'll stick to my 10mm and keep the noise down then."
+  },
+  {
+   "when": "2026-10-07 14:06:31",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] Just saying, the peace and quiet here is almost too suspicious."
+  },
+  {
+   "when": "2026-10-07 14:11:03",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: friendly] Deacon: I've gotta say, this place has a nice vibe to it. The walls are solid and people actually look like they've had a decent meal today."
+  },
+  {
+   "when": "2026-10-07 14:11:32",
+   "names": [
+    "Irene Cragg"
+   ],
+   "text": "[mood: neutral] Irene Cragg: Keeps the clinic quiet, too. I'd much rather spend my time organizing bandages than stitching up gunshot wounds."
+  },
+  {
+   "when": "2026-10-07 14:12:02",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Oh, come on, Arlene. Give it a rest for five minutes. The weather's too nice to be worrying about the end of the world."
+  },
+  {
+   "when": "2026-10-07 14:12:49",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: See, that's the spirit. Paranoid, cautious, and ready to shoot anything that moves."
+  },
+  {
+   "when": "2026-10-07 14:16:08",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: friendly] Piper: I was just thinking about the latest layout for the paper. I really want to get a piece in there about how these smaller outposts are actually holding their own."
+  },
+  {
+   "when": "2026-10-07 14:16:34",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: [chuckle] I can imagine. I'll be sure to mention the dedication of the local guard in my report."
+  },
+  {
+   "when": "2026-10-07 14:16:51",
+   "names": [
+    "Piper",
+    "Arlene Sapp"
+   ],
+   "text": "[mood: amused] Piper: [chuckle] Trust me, I'll make sure you sound like the toughest crew in the Commonwealth. Arlene Sapp: Good. Now I'm going to get back to my post and keep an eye on the road."
+  },
+  {
+   "when": "2026-10-07 14:17:05",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: friendly] Piper: Sounds good. I'll be around if you spot anything interesting worth reporting."
+  },
+  {
+   "when": "2026-10-07 14:26:26",
+   "names": [
+    "Harriet Dunn"
+   ],
+   "text": "[mood: neutral] Harriet Dunn: The purifier's been humming along real steady lately, no leaks to patch for once."
+  },
+  {
+   "when": "2026-10-07 14:26:47",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: amused] Kim: Besides, if it breaks, we've still got enough in the tanks to keep us hydrated for a month."
+  },
+  {
+   "when": "2026-10-07 14:27:14",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: amused] Kim: Luck's got nothing to do with it. We've just got walls that actually stay up."
+  },
+  {
+   "when": "2026-10-07 14:27:39",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: neutral] Kim: I'll be right behind you. Need to make sure the glasses are clean for tomorrow."
+  },
+  {
+   "when": "2026-10-07 14:31:51",
+   "names": [
+    "Harriet Dunn"
+   ],
+   "text": "[mood: neutral] Harriet Dunn: Sky's looking heavy. Hope it doesn't pour all day, or the mud'll be a nightmare by the gate."
+  },
+  {
+   "when": "2026-10-07 14:32:10",
+   "names": [
+    "Harriet Dunn",
+    "Kim"
+   ],
+   "text": "[mood: amused] Harriet Dunn: [chuckle] Always thinking about the till, aren't you? Kim: Can't blame me; it's a lot of work keeping those glasses sparkling."
+  },
+  {
+   "when": "2026-10-07 14:32:23",
+   "names": [
+    "Harriet Dunn",
+    "Kim"
+   ],
+   "text": "[mood: amused] Harriet Dunn: [chuckle] Well, just make sure you don't use the good towels for the bar counters. Kim: No promises, as long as the drinks keep flowing."
+  },
+  {
+   "when": "2026-10-07 14:36:55",
+   "names": [
+    "Brock Rusk"
+   ],
+   "text": "Brock Rusk: [mood: neutral] This grey sky is starting to get on my nerves. I can't tell if it's going to pour or just stay miserable."
+  },
+  {
+   "when": "2026-10-07 14:37:48",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: I don't know, I think the gloom adds a certain charm to the place. Makes the whole settlement look like a painting of a very sad, very rainy Tuesday."
+  },
+  {
+   "when": "2026-10-07 14:38:37",
+   "names": [
+    "Deacon",
+    "Eugene Rowe",
+    "Brock Rusk",
+    "Bruno Conn"
+   ],
+   "text": "[mood: amused] Deacon: I've had enough wet socks in my life to last three lifetimes. Trust me, a pair of dry boots is the real luxury in this wasteland. Eugene Rowe: [chuckle] True enough. I'm just glad we've got a roof that doesn't leak onto the inventory. Brock Rusk: Still, a bit of sun wouldn't hurt. I'm tired of looking at the same dull clouds. Bruno Conn: Give it time. It'll clear up eventually, or we'll all just turn into mushrooms."
+  },
+  {
+   "when": "2026-10-07 14:39:26",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Mushrooms? Now there's a thought. I'm not sure I'm ready for the fungal lifestyle just yet."
+  },
+  {
+   "when": "2026-10-07 14:47:05",
+   "names": [
+    "Bruno Conn"
+   ],
+   "text": "Bruno Conn: [mood: neutral] I'm running low on some of the basic hardware at the emporium. [sigh] Need to find a few more crates of screws if I want to keep the stock up."
+  },
+  {
+   "when": "2026-10-07 14:47:31",
+   "names": [
+    "Brock Rusk"
+   ],
+   "text": "[mood: neutral] Brock Rusk: I can keep an eye out for those things next time I'm scavenging the perimeter. [chuckle] Just don't expect me to bring back anything too heavy."
+  },
+  {
+   "when": "2026-10-07 14:47:53",
+   "names": [
+    "Brock Rusk"
+   ],
+   "text": "[mood: neutral] Brock Rusk: [cough] Still, this humidity is killing me. My mash is barely moving and the air feels like wet wool."
+  },
+  {
+   "when": "2026-10-07 14:48:15",
+   "names": [
+    "Brock Rusk"
+   ],
+   "text": "[mood: amused] Brock Rusk: [chuckle] Always looking for a silver lining with your hides. I'll be happy when the sun actually breaks through these clouds."
+  },
+  {
+   "when": "2026-10-07 14:52:26",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: friendly] Kim: Weather's finally cleared up. It's a nice change from all that mud."
+  },
+  {
+   "when": "2026-10-07 14:52:42",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: amused] Kim: [chuckle] Yeah, though more sun just means more thirsty people coming to the bar. I'm not complaining."
+  },
+  {
+   "when": "2026-10-07 14:52:58",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: amused] Kim: With the way the supply routes are running, I think we're set. Besides, people will drink whatever we pour if it's cold."
+  },
+  {
+   "when": "2026-10-07 14:53:03",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: friendly] Kim: Safe travels!"
+  },
+  {
+   "when": "2026-10-07 14:53:16",
+   "names": [
+    "Kim"
+   ],
+   "text": "[mood: amused] Kim: Still hanging around? I thought you were making a break for it."
+  },
+  {
+   "when": "2026-10-07 19:01:31",
+   "names": [],
+   "text": "[mood: friendly]"
+  },
+  {
+   "when": "2026-10-07 19:02:23",
+   "names": [
+    "Kim"
+   ],
+   "text": "Kim: [mood: amused] Nice dress, right?"
+  },
+  {
+   "when": "2026-10-07 19:02:43",
+   "names": [
+    "Kim"
+   ],
+   "text": "Kim: [mood: puzzled] I have no idea what that means."
+  },
+  {
+   "when": "2026-10-07 19:03:07",
+   "names": [],
+   "text": "[mood: amused]Kim: [chuckle] About time. I was starting to think the dust was part of the decor."
+  },
+  {
+   "when": "2026-10-07 19:04:52",
+   "names": [
+    "Kim"
+   ],
+   "text": "Kim: [mood: neutral] ..."
+  },
+  {
+   "when": "2026-10-07 19:05:00",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: friendly] Piper: Yeah?"
+  },
+  {
+   "when": "2026-10-07 19:05:48",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: suspicious]"
+  },
+  {
+   "when": "2026-10-07 19:07:41",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: friendly] Here you go."
+  },
+  {
+   "when": "2026-10-07 19:07:44",
+   "names": [],
+   "text": "[mood: amused]Piper: Here. Try not to spill it on the floor you just cleaned."
+  },
+  {
+   "when": "2026-10-07 19:17:20",
+   "names": [
+    "Edna Blunt"
+   ],
+   "text": "Edna Blunt: [mood: tired] My back is killing me from that digging. [sigh]"
+  },
+  {
+   "when": "2026-10-07 19:17:41",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: I've got a beer in here if anyone's looking to forget about their sore muscles."
+  },
+  {
+   "when": "2026-10-07 19:22:03",
+   "names": [],
+   "text": "[mood: friendly] It really is. [chuckle] You've done a hell of a job turning this place around, Sebastian."
+  },
+  {
+   "when": "2026-10-07 19:22:50",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: neutral] You're not getting any younger, Sebastian. Where's the fire this time?"
+  },
+  {
+   "when": "2026-10-07 19:23:42",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: neutral] Yeah, Nordhagen's come a long way, I'll give you that. What's the plan when we get back there, anyway?"
+  },
+  {
+   "when": "2026-10-07 19:36:26",
+   "names": [],
+   "text": "[mood: neutral] I'm airborne, circling above you, keeping a sharp eye on our surroundings, just give me a heads up if you need me to change altitude or head in a different direction."
+  },
+  {
+   "when": "2026-10-07 19:38:23",
+   "names": [],
+   "text": "[mood: neutral] Ah, vertibird's on the ground, all systems nominal, what's the plan now that we're back at Nordhagen Beach? You said something about trading some stuff, what've you got in mind?"
+  },
+  {
+   "when": "2026-10-07 19:47:24",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Look at this place. Actually feels like a vacation when you aren't dodging plasma bolts."
+  },
+  {
+   "when": "2026-10-07 19:47:47",
+   "names": [],
+   "text": "[mood: happy]Piper: It really is. I'm starting to think some of these spots are actually becoming home."
+  },
+  {
+   "when": "2026-10-07 19:48:07",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Just don't get too cozy. The second we start liking the scenery is usually when something decides to try and eat us."
+  },
+  {
+   "when": "2026-10-07 19:48:24",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: [chuckle] Oh, hush. Let us have one afternoon where the world isn't ending."
+  },
+  {
+   "when": "2026-10-07 19:48:35",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] Fine, fine. But if a deathclaw wanders onto the beach, I'm the first one heading for the hills."
+  },
+  {
+   "when": "2026-10-07 19:53:57",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: irritated] Piper: I'm starting to think my coat is never going to actually dry out in this humidity. [sigh]"
+  },
+  {
+   "when": "2026-10-07 19:54:17",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: [chuckle] If I start sprouting mushrooms, I'm holding you personally responsible for the medical bill."
+  },
+  {
+   "when": "2026-10-07 19:54:35",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: [chuckle] Yeah, because nothing says high fashion like a fungal infection. I think I'll stick to the trench coat, thanks."
+  },
+  {
+   "when": "2026-10-07 19:54:53",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: At least I'd be the talk of the town for something other than being a nuisance to the Mayor."
+  },
+  {
+   "when": "2026-10-07 19:55:07",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: [chuckle] Now that's actually a decent hook. I might just use it for a satire piece on the local fashion scene."
+  },
+  {
+   "when": "2026-10-07 19:55:26",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: I can see it now. The public's obsession with garden waste. [chuckle]"
+  },
+  {
+   "when": "2026-10-07 19:55:45",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: Anyway, I'm not actually going to write about composting... unless I find a really pathetic angle for it."
+  },
+  {
+   "when": "2026-10-07 20:02:29",
+   "names": [],
+   "text": "[mood: thinking] Back to the big metal bird in the sky, huh? [sigh] I'm game, as long as we don't get lectured by some Paladin for half the trip."
+  },
+  {
+   "when": "2026-10-07 20:04:54",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [wear: Militia Hat] Finally, a project. Just don't tell me you want one of those stations that plays nothing but elevator music and static."
+  },
+  {
+   "when": "2026-10-07 20:09:19",
+   "names": [
+    "Dottie Nash"
+   ],
+   "text": "[mood: friendly] Dottie Nash: You should've just let me help you with the heavy lifting."
+  },
+  {
+   "when": "2026-10-07 20:09:43",
+   "names": [
+    "Palmer Voss"
+   ],
+   "text": "[mood: neutral] Palmer Voss: I wonder if the radio's got any more of those old tunes coming up..."
+  },
+  {
+   "when": "2026-10-07 20:14:19",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] I've got to say, the air is so thick today I feel like I'm breathing through a wet blanket. [chuckle]"
+  },
+  {
+   "when": "2026-10-07 20:14:38",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] Maybe you can just market them as \"pre-moistened\" and charge double."
+  },
+  {
+   "when": "2026-10-07 20:14:56",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] Just don't start using moonshine as a substitute unless you want your patients waking up with a hangover."
+  },
+  {
+   "when": "2026-10-07 20:26:32",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: You know, looking at this place, I'm starting to miss the thrill of almost getting shot every ten minutes. It's almost too quiet here."
+  },
+  {
+   "when": "2026-10-07 20:32:08",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] I've gotta say, these farm clothes are a bit too authentic. I'm starting to feel the sudden urge to wake up at four in the morning and stare at a turnip."
+  },
+  {
+   "when": "2026-10-07 20:32:34",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: See, that's the spirit. I'll just lean into the role and start complaining about the soil acidity."
+  },
+  {
+   "when": "2026-10-07 20:33:08",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Hey, a mole is a great disguise. No one suspects the guy who's essentially a human potato."
+  },
+  {
+   "when": "2026-10-07 20:33:33",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: A human potato. I like that. Maybe I'll start wearing a burlap sack for a hat."
+  },
+  {
+   "when": "2026-10-07 20:34:20",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Quiet is dangerous. That's usually when something with too many legs decides to visit."
+  },
+  {
+   "when": "2026-10-07 20:34:48",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Just as long as it's not some upbeat tune that makes me want to start dancing in these rags."
+  },
+  {
+   "when": "2026-10-08 00:56:48",
+   "names": [
+    "Pilot Hayes"
+   ],
+   "text": "Pilot Hayes: [mood: neutral] Morning, sounds like it's going to be a beautiful day."
+  },
+  {
+   "when": "2026-10-08 00:59:44",
+   "names": [],
+   "text": "[mood: friendly]Deacon: Comfy as can be, thanks for asking."
+  },
+  {
+   "when": "2026-10-08 01:00:26",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: neutral] Hmm, Emma's been doing all right, I think. We've been meaning to check in on her again soon. How about you, Sebastian, how's everything going?"
+  },
+  {
+   "when": "2026-10-08 01:01:14",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: confident] I've been tracking it; we're holding steady for now."
+  },
+  {
+   "when": "2026-10-08 01:01:44",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: puzzled] Sorry, what was that?"
+  },
+  {
+   "when": "2026-10-08 01:02:16",
+   "names": [
+    "Pilot Hayes"
+   ],
+   "text": "Pilot Hayes: [mood: neutral] I think you mean cores, and we're all set. We've got a few in the cargo hold to keep us airborne."
+  },
+  {
+   "when": "2026-10-08 01:02:31",
+   "names": [
+    "Pilot Hayes"
+   ],
+   "text": "Pilot Hayes: [mood: friendly] Just doing my job."
+  },
+  {
+   "when": "2026-10-08 01:13:16",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] [chuckle] I think it's charming. Gives the place some actual character."
+  },
+  {
+   "when": "2026-10-08 01:13:56",
+   "names": [],
+   "text": "[mood: amused]Deacon: [laugh] Please. I'm a man of many talents, but public singing isn't one of them. I prefer my performances to be the kind where nobody knows I was there."
+  },
+  {
+   "when": "2026-10-08 01:14:24",
+   "names": [],
+   "text": "[mood: amused]Nick Valentine: He's not wrong. I've heard some things in my time, but a singing Deacon might actually be the most terrifying prospect in the Commonwealth."
+  },
+  {
+   "when": "2026-10-08 01:14:41",
+   "names": [],
+   "text": "[mood: amused]Piper: No one's dissing him. The man's a treasure."
+  },
+  {
+   "when": "2026-10-08 01:14:50",
+   "names": [],
+   "text": "[mood: amused]MacCready: Just as long as he doesn't start charging admission for the show."
+  },
+  {
+   "when": "2026-10-08 01:15:28",
+   "names": [],
+   "text": "[mood: amused]Piper: I'd pay just to see the look on the crowd's face."
+  },
+  {
+   "when": "2026-10-08 01:15:46",
+   "names": [],
+   "text": "[mood: amused]Mama Murphy: The Sight didn't mention anything about a concert, but I'll take the music over the screaming any day."
+  },
+  {
+   "when": "2026-10-08 01:17:57",
+   "names": [],
+   "text": "[mood: neutral]Piper: Looks like a real dump. Who'd actually want to stay in a place like that?"
+  },
+  {
+   "when": "2026-10-08 01:19:01",
+   "names": [],
+   "text": "[mood: amused]Piper: Let him be. He's probably just wondering if we can get this place any more fortified."
+  },
+  {
+   "when": "2026-10-08 01:31:24",
+   "names": [
+    "Cait"
+   ],
+   "text": "Cait: [mood: impressed] Now that's a beaut! I can practically feel the recoil from here. I'm gonna have a bloody field day with this thing."
+  },
+  {
+   "when": "2026-10-08 13:35:15",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: thinking] Piper: I've been thinking about that piece on Sanctuary. I need to find a way to make the layout look professional without running out of ink."
+  },
+  {
+   "when": "2026-10-08 13:35:53",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: Charcoal? I'm trying to run a newspaper, not draw cave paintings."
+  },
+  {
+   "when": "2026-10-08 13:37:08",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: I'm not planning on my work being \"thrown away,\" thank you very much."
+  },
+  {
+   "when": "2026-10-08 13:38:33",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: You're just trying to get me to write a food column."
+  },
+  {
+   "when": "2026-10-08 13:39:50",
+   "names": [],
+   "text": "[mood: amused]Piper: Alright, alright, enough about the dirt. I think I'll go see if I can find some actual ink."
+  },
+  {
+   "when": "2026-10-08 13:44:01",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Look at this place. Seriously, it's almost too peaceful. I'm just waiting for the other shoe to drop."
+  },
+  {
+   "when": "2026-10-08 13:44:19",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] Oh, hush. For once, just let us enjoy the quiet without a deathclaw crashing the party."
+  },
+  {
+   "when": "2026-10-08 13:45:40",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: thinking] We've got a mountain of loose ends scattered all over the place, plus some Brotherhood business and a few Railroad jobs. It's a long list. Which part of the map are we focusing on first?"
+  },
+  {
+   "when": "2026-10-08 13:47:06",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: neutral] Back into the city, then. That's a lot of ruins to sift through."
+  },
+  {
+   "when": "2026-10-08 13:47:21",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] You alright there? You sound like you've got a piece of wasteland grit stuck in your throat."
+  },
+  {
+   "when": "2026-10-08 13:48:21",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] I'm fond of the coat, but I'm always down for an upgrade if it keeps me from getting shot."
+  },
+  {
+   "when": "2026-10-08 13:49:03",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] Hey, a little extra plating wouldn't hurt. Besides, it's hard to get the scoop if I'm dead."
+  },
+  {
+   "when": "2026-10-08 13:50:56",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: neutral] Yeah?"
+  },
+  {
+   "when": "2026-10-08 13:51:08",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: puzzled] Put on my what?"
+  },
+  {
+   "when": "2026-10-08 13:51:35",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: puzzled] Don't leave me hanging. What are you trying to get me to wear?"
+  },
+  {
+   "when": "2026-10-08 13:51:47",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Right, better safe than sorry. [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Leg] [wear: Combat Armor Left Leg] [wear: Combat Armor Helmet] [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-10-08 13:51:54",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: [mood: neutral] Great. Just my luck to be taking a stroll through the ruins. Piper: [mood: confident] Stop complaining. We've done this a thousand times."
+  },
+  {
+   "when": "2026-10-08 13:53:00",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: impressed] A plasma rifle? Now we're talking. This should make the \"walking\" part of the trip a lot more interesting."
+  },
+  {
+   "when": "2026-10-08 13:53:37",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Finally, a bit of peace. I'm getting out of this heavy gear. [remove: armour]"
+  },
+  {
+   "when": "2026-10-08 13:58:44",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] I'll take \"exposed\" over \"about to be eaten by a Mirelurk\" any day, Deacon."
+  },
+  {
+   "when": "2026-10-08 13:59:09",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: friendly] At least we've got a roof over our heads here. Right, Deacon?"
+  },
+  {
+   "when": "2026-10-08 14:00:52",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: irritated] Hey! I just did the math! I had forty-two and you gave me fifty-nine. That's a hundred and one. Try again!"
+  },
+  {
+   "when": "2026-10-08 14:01:11",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [remove: armour] I know that! I was talking about the cartridges you just handed me. God, it's good to finally get this gear off."
+  },
+  {
+   "when": "2026-10-08 14:02:46",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: irritated] Oh, shut it, Deacon. I can do math and survive the wasteland at the same time."
+  },
+  {
+   "when": "2026-10-08 14:05:14",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Ugh, I just took it off! [wear: Combat Armor Chest Piece] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Right Leg] [wear: Combat Armor Helmet] Fine, back in the oven."
+  },
+  {
+   "when": "2026-10-08 14:06:09",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: somber] It really puts things in perspective. I can't even imagine the strength it takes to just keep farming after a loss like that."
+  },
+  {
+   "when": "2026-10-08 14:29:53",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: Not just one, either! We're talking a couple of them! Piper: Stop analyzing it and start shooting! [use: Plasma]"
+  },
+  {
+   "when": "2026-10-08 14:45:54",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: puzzled] Why am I sitting here?"
+  },
+  {
+   "when": "2026-10-08 15:29:08",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Morning everyone. I'm not saying this place is a dump, but I think I've seen more cheerful atmospheres in a crypt."
+  },
+  {
+   "when": "2026-10-08 15:29:23",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: Oh, ignore him. He just hasn't had his coffee yet."
+  },
+  {
+   "when": "2026-10-08 15:29:41",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Coffee? [chuckle] Please. I'm an agent of mystery and shadows. I don't need bean water to be a ray of sunshine."
+  },
+  {
+   "when": "2026-10-08 15:30:33",
+   "names": [
+    "Heather"
+   ],
+   "text": "[mood: friendly] Heather: Morning!"
+  },
+  {
+   "when": "2026-10-08 15:31:07",
+   "names": [],
+   "text": "[mood: amused]Piper: Hey, don't be so dramatic. It's probably just a little burnt."
+  },
+  {
+   "when": "2026-10-08 15:31:19",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: You're on. [wear: Red Leather Trench Coat]"
+  },
+  {
+   "when": "2026-10-08 15:31:44",
+   "names": [
+    "Piper",
+    "Heather",
+    "Deacon"
+   ],
+   "text": "Piper: [wear: Red Leather Trench Coat] Much better. I can't fight raiders in a jumpsuit. Heather: I'm already set. Deacon: And I'm back to looking like a professional."
+  },
+  {
+   "when": "2026-10-08 15:31:58",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: confident] This is a classic. It's professional and practical."
+  },
+  {
+   "when": "2026-10-08 15:32:11",
+   "names": [],
+   "text": "[mood: neutral]Deacon: So, what's the plan? We just standing around or are we actually going somewhere?"
+  },
+  {
+   "when": "2026-10-08 15:32:47",
+   "names": [],
+   "text": "[mood: amused]Heather: Patience is a virtue, but I'm with him. I'm starting to get restless."
+  },
+  {
+   "when": "2026-10-08 15:33:33",
+   "names": [],
+   "text": "[mood: concerned]Heather: Great. Just what we needed."
+  },
+  {
+   "when": "2026-10-08 15:33:52",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: nervous] Look at the size of that one! I think we're going to need more than just a few bullets for this guy."
+  },
+  {
+   "when": "2026-10-08 15:34:06",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: confident] Size doesn't matter when you've got plasma!"
+  },
+  {
+   "when": "2026-10-08 15:39:50",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: neutral] Yeah, definitely an oversized piece of junk. Let's see if it's actually worth anything."
+  },
+  {
+   "when": "2026-10-08 16:01:19",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: happy] I certainly hope so. I'm exhausted."
+  },
+  {
+   "when": "2026-10-08 16:04:21",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: [mood: amused] Tell me about it. It's like they're trying to weaponize the music. Deacon: [mood: sarcastic] This is a new level of auditory torture. I think my ears are actually bleeding. Heather: [mood: neutral] It's certainly... unique. Though \"stinker\" is probably being generous."
+  },
+  {
+   "when": "2026-10-08 16:39:59",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [wear: Combat Armor Helmet] There. Much better. Now I can actually feel a bit safer.Piper: You look like a real soldier now, Heather. Just don't let it go to your head.Deacon: Or let it slide down over your eyes. That would be a real tragedy."
+  },
+  {
+   "when": "2026-10-08 16:42:10",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Just don't let any of those bugs migrate to my wardrobe. This wig is a delicate ecosystem on its own."
+  },
+  {
+   "when": "2026-10-08 16:43:00",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] I'm more worried about the humidity than the bugs. I feel like I'm wearing a wet blanket on my head."
+  },
+  {
+   "when": "2026-10-08 16:43:31",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Speaking of the garden, I saw a couple of those oversized rad-roaches trying to make a home in the crates earlier. I almost felt bad for them before I stepped on one."
+  },
+  {
+   "when": "2026-10-08 16:44:08",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: I'll try to keep the gunk to a minimum. Though with this outfit, I'm basically a walking sponge for whatever's on the ground."
+  },
+  {
+   "when": "2026-10-08 16:44:44",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] Though I think 'distressed' is an understatement. I'm pretty sure this shirt is mostly held together by hope and a few stubborn threads."
+  },
+  {
+   "when": "2026-10-08 23:55:33",
+   "names": [],
+   "text": "[mood: friendly] Sounds like a plan. I'm ready when you are [chuckle]."
+  },
+  {
+   "when": "2026-10-08 23:55:49",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Always the handyman. [chuckle]"
+  },
+  {
+   "when": "2026-10-08 23:56:19",
+   "names": [],
+   "text": "[mood: neutral]Deacon: Ready when you are."
+  },
+  {
+   "when": "2026-10-08 23:56:30",
+   "names": [],
+   "text": "[mood: friendly]Piper: Let's get moving before the weather decides to change on us again."
+  },
+  {
+   "when": "2026-10-08 23:56:44",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: South it is. Hope the scenery is better than the coffee."
+  },
+  {
+   "when": "2026-10-08 23:56:51",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: confident] Always a good excuse for a front-page scoop."
+  },
+  {
+   "when": "2026-10-08 23:57:02",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: friendly] Right behind you."
+  },
+  {
+   "when": "2026-10-08 23:57:58",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [chuckle] Though with our luck, we'll probably just walk in a giant circle."
+  },
+  {
+   "when": "2026-10-08 23:58:28",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: [wear: Athletic Outfit] [wear: DC Guard Left Arm Armor] [wear: DC Guard Right Arm Armor] [wear: DC Guard Umpire's Pads] [wear: Road Leathers] [wear: Sunglasses] [chuckle] I prefer a bit of a breeze, but fine."
+  },
+  {
+   "when": "2026-10-08 23:58:51",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: confident] About time we had some action."
+  },
+  {
+   "when": "2026-10-08 23:59:19",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: impressed] Nice shot."
+  },
+  {
+   "when": "2026-10-08 23:59:51",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: surprised] Whoa! Since when are the Minutemen on the payroll of the \"kill Deacon\" club?"
+  },
+  {
+   "when": "2026-10-09 00:00:41",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: relieved] I'm all for that. My feet are killing me."
+  },
+  {
+   "when": "2026-10-09 00:00:58",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: friendly] Finally. I thought we'd never get back."
+  },
+  {
+   "when": "2026-10-09 00:04:10",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [wear: Lab Coat] [wear: Prospector's Hat] Hey, I can pull off the 'eccentric scientist' look. [wear: Sea Captain's Hat] Or maybe the 'lost at sea' vibe. This is definitely a bold fashion choice."
+  },
+  {
+   "when": "2026-10-09 00:04:24",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Thanks. Glad someone appreciates the high fashion of the wasteland."
+  },
+  {
+   "when": "2026-10-09 00:04:47",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] He's not wrong, though. You look like you're about to sell me a fake miracle cure."
+  },
+  {
+   "when": "2026-10-09 00:07:09",
+   "names": [
+    "Abraham Finch"
+   ],
+   "text": "[mood: friendly] Abraham Finch: Just keeping things moving, son. Everything's running smooth, thanks to the work you put in to make this place a real hub."
+  },
+  {
+   "when": "2026-10-09 00:18:45",
+   "names": [],
+   "text": "[mood: friendly] Morning. [sigh] It's a damn bleak one out here, isn't it?"
+  },
+  {
+   "when": "2026-10-09 00:20:16",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: sarcastic] Deacon: Bleak? I think it's lovely. Really brings out the grey in everything."
+  },
+  {
+   "when": "2026-10-09 00:21:16",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Bleak is the new black in the Commonwealth. [chuckle] I'm practically blending into the scenery."
+  },
+  {
+   "when": "2026-10-09 00:22:42",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [wear: Red Leather Trench Coat] Better. I can't stand the chill in this jumpsuit."
+  },
+  {
+   "when": "2026-10-09 00:22:58",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] [chuckle] Look at you, getting all fancy with the outerwear. You almost look like a real reporter now."
+  },
+  {
+   "when": "2026-10-09 00:23:13",
+   "names": [],
+   "text": "[mood: amused]Piper: Better a reporter than a guy who looks like he's about to start a very sad barbershop."
+  },
+  {
+   "when": "2026-10-09 00:23:54",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Road leathers and a very distinguished wig. It's a timeless look."
+  },
+  {
+   "when": "2026-10-09 00:27:55",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: Fine. Better safe than sorry. [wear: Combat Armor Helmet] [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Leg]"
+  },
+  {
+   "when": "2026-10-09 00:29:05",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: I'm wearing the coat, but fine. [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Leg] [wear: Combat Armor Left Leg] [wear: Combat Armor Helmet]"
+  },
+  {
+   "when": "2026-10-09 00:31:42",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Fine! [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Leg] [wear: Combat Armor Left Leg] [wear: Combat Armor Helmet] Happy now?"
+  },
+  {
+   "when": "2026-10-09 00:32:35",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: irritated] I was getting ready!"
+  },
+  {
+   "when": "2026-10-09 00:37:41",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Look at this place. Pure luxury."
+  },
+  {
+   "when": "2026-10-09 00:42:08",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Deacon, obviously! Who else is the resident fashion disaster? [mood: amused]"
+  },
+  {
+   "when": "2026-10-09 00:43:33",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: friendly] Now we're talking. My pockets were starting to feel dangerously light."
+  },
+  {
+   "when": "2026-10-09 00:48:41",
+   "names": [
+    "Knight-Sergeant Keene"
+   ],
+   "text": "[mood: stern] Knight-Sergeant Keene: Stand down, soldier! You're interfering with a secure Brotherhood operation."
+  },
+  {
+   "when": "2026-10-09 00:48:57",
+   "names": [
+    "Knight-Sergeant Keene"
+   ],
+   "text": "[mood: irritated] Knight-Sergeant Keene: Not now! We're in the middle of a fight!"
+  },
+  {
+   "when": "2026-10-09 00:49:12",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: sarcastic] Deacon: [chuckle] Always so welcoming, these tin cans."
+  },
+  {
+   "when": "2026-10-09 00:49:44",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] Look at them go. Just another day in the neighborhood."
+  },
+  {
+   "when": "2026-10-09 00:49:56",
+   "names": [],
+   "text": "[mood: neutral]"
+  },
+  {
+   "when": "2026-10-09 00:50:07",
+   "names": [],
+   "text": "[mood: grateful]"
+  },
+  {
+   "when": "2026-10-09 00:50:18",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: On it. Give me a second to find a decent perch."
+  },
+  {
+   "when": "2026-10-09 00:55:27",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: concerned] Watch out!"
+  },
+  {
+   "when": "2026-10-09 00:55:57",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: irritated] Speak for yourself! I've still got one right here!"
+  },
+  {
+   "when": "2026-10-09 00:56:39",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: confident] Just a second! Got him!"
+  },
+  {
+   "when": "2026-10-09 00:57:48",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: irritated] Ow! Who put a turret here?!"
+  },
+  {
+   "when": "2026-10-09 00:58:02",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Shocker. Raiders and automated guns. Truly a revolutionary discovery."
+  },
+  {
+   "when": "2026-10-09 00:58:45",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: friendly] It's a nice spot. Much better than those rusty ships."
+  },
+  {
+   "when": "2026-10-09 00:59:15",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [remove: armour] Finally. I can actually breathe again."
+  },
+  {
+   "when": "2026-10-09 00:59:37",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [remove: armour] Much better. It's a relief to be out of all that gear."
+  },
+  {
+   "when": "2026-10-09 01:00:13",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Vacation. Right. I can't wait to see which \"relaxing\" activity involves us almost getting eaten by something."
+  },
+  {
+   "when": "2026-10-09 01:02:18",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] Oh? I'm all ears. Let's see if your taste in fashion has improved since the last time."
+  },
+  {
+   "when": "2026-10-09 01:03:09",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: amused] Well, let's see if they fit. [wear: Mechanic Shorts w/out Sash]"
+  },
+  {
+   "when": "2026-10-09 01:04:28",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [wear: Mechanic Shorts w/out Sash] Not bad. They're actually pretty comfortable."
+  },
+  {
+   "when": "2026-10-09 01:09:43",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Hey, it's called versatility. I'm a master of disguise, remember?"
+  },
+  {
+   "when": "2026-10-09 01:10:32",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Leg] [wear: Combat Armor Helmet] Thanks. Better to have it and not need it."
+  },
+  {
+   "when": "2026-10-09 01:13:17",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: thinking] I wonder if I can find a way to get some fresh ink shipments from the coast without spending every cap I own."
+  },
+  {
+   "when": "2026-10-09 01:14:18",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: You could always try the \"starving journalist\" plea. Maybe some trader will give you a discount just so you'll stop looking so desperate."
+  },
+  {
+   "when": "2026-10-09 01:19:08",
+   "names": [],
+   "text": "[mood: friendly] Hey there. [chuckle] You're looking for some gear, aren't you?"
+  },
+  {
+   "when": "2026-10-09 01:19:17",
+   "names": [],
+   "text": "[mood: friendly] Hey there, Sebastian. [chuckle] You're looking sharp as always tonight."
+  },
+  {
+   "when": "2026-10-09 01:19:23",
+   "names": [],
+   "text": "[mood: puzzled] Loud and clear. Why are you asking?"
+  },
+  {
+   "when": "2026-10-09 01:20:38",
+   "names": [],
+   "text": "[mood: friendly] Reba. Reba Cooke. [chuckle] You forget already?"
+  },
+  {
+   "when": "2026-10-09 01:21:19",
+   "names": [],
+   "text": "[mood: puzzled] I'm right here. [sigh] What's with the rush?"
+  },
+  {
+   "when": "2026-10-09 01:21:39",
+   "names": [],
+   "text": "[mood: friendly] I run the general store. If you need something for the camp or just some gear, I'm the one to talk to."
+  },
+  {
+   "when": "2026-10-09 01:23:40",
+   "names": [],
+   "text": "[mood: friendly] I guess you're right, it's not like we're expecting any trouble here at Nordhagen Beach, the walls are secure and we've got a good group of people, [remove: Combat Armor Helmet] [remove: Combat Armor Chest Piece] [remove: Combat Armor Right Leg] I can ditch the armor for now."
+  },
+  {
+   "when": "2026-10-09 01:23:49",
+   "names": [],
+   "text": "[mood: neutral] Yeah, I heard you, and I took off the extra armor, I'm just in my Mechanic Shorts now."
+  },
+  {
+   "when": "2026-10-09 01:24:05",
+   "names": [],
+   "text": "[mood: happy] It really is, I love it here, the view of the water is amazing, and it's so peaceful, I could just sit in this spot and relax for hours."
+  },
+  {
+   "when": "2026-10-09 01:24:23",
+   "names": [],
+   "text": "[mood: neutral] I know, it's nice to have the Brotherhood of Steel around, even if they can be a bit much sometimes, but it's good to have them watching our backs, especially with the Prydwen hovering above us, it's definitely a safe haven."
+  },
+  {
+   "when": "2026-10-09 01:24:39",
+   "names": [],
+   "text": "[mood: puzzled] No, what were you going to say, you just trailed off, are you okay?"
+  },
+  {
+   "when": "2026-10-09 01:24:47",
+   "names": [],
+   "text": "[mood: surprised] You're an honorary member of the Brotherhood of Steel, that's really something, I've seen how they operate, they don't just hand out honors like that."
+  },
+  {
+   "when": "2026-10-09 01:24:57",
+   "names": [],
+   "text": "[mood: friendly] That's really cool, I'm sure it's not an easy thing to achieve, you must have earned their respect, what's it like being an honorary member, do you get to work with them often?"
+  },
+  {
+   "when": "2026-10-09 01:25:40",
+   "names": [],
+   "text": "[mood: neutral] Yeah, I've heard of Lieutenant Danse, he's a Paladin in the Brotherhood of Steel, but what's really interesting is that he's actually a synth, it's crazy to think about."
+  },
+  {
+   "when": "2026-10-09 01:25:56",
+   "names": [],
+   "text": "[mood: neutral] I was with you when we found out, you told me about it, it was pretty shocking news at the time."
+  },
+  {
+   "when": "2026-10-09 01:26:07",
+   "names": [],
+   "text": "[mood: puzzled] I must have heard it from someone else then, I don't know, it's just something I knew, I guess it was just common knowledge or something."
+  },
+  {
+   "when": "2026-10-09 01:26:15",
+   "names": [],
+   "text": "[mood: neutral] Yeah, it's not every day you find out someone you trusted is a synth, especially someone in a high position like Lieutenant Danse."
+  },
+  {
+   "when": "2026-10-09 01:26:22",
+   "names": [],
+   "text": "[mood: somber] Sorry, you're right, I shouldn't have said that, I don't actually know how I knew about Danse being a synth, I just did."
+  },
+  {
+   "when": "2026-10-09 01:28:05",
+   "names": [],
+   "text": "[mood: somber] It's nice to have a place like this to unwind, after everything we've been through."
+  },
+  {
+   "when": "2026-10-09 01:28:22",
+   "names": [],
+   "text": "[mood: somber] Well, we've been dealing with a lot, from the Institute to the Brotherhood, and all the settlements in between, it's been a long and tough road, but we've made it through together."
+  },
+  {
+   "when": "2026-10-09 01:35:04",
+   "names": [
+    "Vernon Rudd"
+   ],
+   "text": "[mood: neutral] Vernon Rudd: Been meaning to ask, have you noticed the fishing's been decent lately, we should get some of the settlers to bring in a catch for dinner, it's been a while since we've had something other than brahmin."
+  },
+  {
+   "when": "2026-10-09 01:41:27",
+   "names": [],
+   "text": "[mood: neutral] I've been thinking of changing up the specials at the bar, maybe add some new recipes to keep things interesting, what do you think?"
+  },
+  {
+   "when": "2026-10-09 01:41:40",
+   "names": [
+    "Myrtle Hendrix"
+   ],
+   "text": "[mood: friendly] Myrtle Hendrix: That sounds like a great idea, I've been getting a bit bored with the same old drinks myself, maybe we can brainstorm some new ideas together."
+  },
+  {
+   "when": "2026-10-09 01:41:54",
+   "names": [
+    "Dottie Nash"
+   ],
+   "text": "[mood: thinking] Dottie Nash: I was thinking of trying to make something with the wild berries that grow just outside the settlement, they're supposed to be pretty sweet this time of year."
+  },
+  {
+   "when": "2026-10-09 01:46:26",
+   "names": [],
+   "text": "[mood: happy]"
+  },
+  {
+   "when": "2026-10-09 01:51:34",
+   "names": [
+    "Herschel Slade"
+   ],
+   "text": "[mood: friendly] Herschel Slade: I've been thinking of starting a small garden here in Nordhagen Beach, maybe get some of the younger settlers involved in growing their own food."
+  },
+  {
+   "when": "2026-10-09 01:51:54",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: neutral] That's a great idea, we could use some fresh produce around here, and it'd be a good way to get the kids involved in something useful."
+  },
+  {
+   "when": "2026-10-09 01:53:19",
+   "names": [
+    "Piper",
+    "Herschel Slade",
+    "Deirdre Lockett"
+   ],
+   "text": "[mood: amused] Piper: I'm sure she does, and I'm sure it's all very... interesting, considering some of the things I've seen Deacon walking around in. [laugh] Herschel Slade: [mood: happy] Oh boy, don't even get me started on Deacon's sense of style, I've seen him wear some pretty wild outfits. Deirdre Lockett: [mood: friendly] Hey, someone's got to keep things entertaining around here, and if it's not Deacon's wardrobe, I don't know what is."
+  },
+  {
+   "when": "2026-10-09 01:56:48",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: neutral] The rain can be a real pain, I've been trying to keep my gear dry while I'm out on patrols, it's not easy when everything is so wet all the time."
+  },
+  {
+   "when": "2026-10-09 01:57:00",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: neutral] I feel you, I've been trying to get some interviews done for my paper, but nobody wants to stand outside in this mess, can't blame them really."
+  },
+  {
+   "when": "2026-10-09 01:57:14",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [mood: neutral] Have you thought about writing a story about the settlement here at Nordhagen Beach, I think people would be interested in hearing about how we've managed to build a community in a place like this."
+  },
+  {
+   "when": "2026-10-09 02:02:04",
+   "names": [
+    "Dottie Nash"
+   ],
+   "text": "Dottie Nash: [mood: neutral] I've seen you tinkering with it, Myrtle, but I haven't had a chance to take a closer look, what seems to be the main problem you're running into with the old bike?"
+  },
+  {
+   "when": "2026-10-09 02:02:23",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] You two and your projects, always trying to fix something or cook up a new scheme, I'm starting to think you're more trouble than you're worth, [laugh]."
+  },
+  {
+   "when": "2026-10-09 02:02:50",
+   "names": [
+    "Dottie Nash"
+   ],
+   "text": "Dottie Nash: [mood: amused] I think we do a pretty good job of keeping things interesting, and it's not like we're hurting anyone, just trying to make the best of things around here."
+  },
+  {
+   "when": "2026-10-09 12:24:46",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: friendly] It really is the perfect spot to just clear your head."
+  },
+  {
+   "when": "2026-10-09 12:25:04",
+   "names": [
+    "Piper"
+   ],
+   "text": "[mood: amused] Piper: Oh, hush. Some of us actually appreciate a view that doesn't involve a crumbling concrete wall."
+  },
+  {
+   "when": "2026-10-09 12:25:35",
+   "names": [
+    "Heather"
+   ],
+   "text": "[mood: relieved] Heather: Sounds like a plan. I'm beat."
+  },
+  {
+   "when": "2026-10-09 12:25:49",
+   "names": [],
+   "text": "[mood: relieved]"
+  },
+  {
+   "when": "2026-10-09 12:26:37",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: sarcastic] Careful, Piper. If you sleep too long, you might actually miss a scoop. [chuckle]"
+  },
+  {
+   "when": "2026-10-09 12:26:51",
+   "names": [],
+   "text": "[mood: neutral]Piper: Right on it."
+  },
+  {
+   "when": "2026-10-09 12:27:24",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Oh, great. Now I can finally blend in with the tin cans. [wear: Combat Armor Chest Piece]"
+  },
+  {
+   "when": "2026-10-09 12:27:36",
+   "names": [
+    "Deacon"
+   ],
+   "text": "[mood: amused] Deacon: Fine, fine. [wear: Combat Armor Chest Piece] How do I look? Still too stealthy?"
+  },
+  {
+   "when": "2026-10-09 12:28:18",
+   "names": [
+    "Heather"
+   ],
+   "text": "Heather: [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Leg] [wear: Combat Armor Helmet] On it."
+  },
+  {
+   "when": "2026-10-09 12:28:31",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [wear: Combat Armor Right Leg] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Helmet] Ready when you are."
+  },
+  {
+   "when": "2026-10-09 12:28:52",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Hope you're not planning on walking us straight into a deathclaw nest today."
+  },
+  {
+   "when": "2026-10-09 12:29:16",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: sarcastic] Spoken like a man who enjoys watching us run for our lives."
+  },
+  {
+   "when": "2026-10-09 12:29:24",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] [chuckle] Now that's a motivating speech."
+  },
+  {
+   "when": "2026-10-09 12:29:52",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] Give him a break, he's probably just thinking about where we're heading first."
+  },
+  {
+   "when": "2026-10-09 12:31:05",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: angry] Get back!"
+  },
+  {
+   "when": "2026-10-09 12:33:30",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [mood: amused] Oh, please tell me it's a passionate love letter to a radroach. That would really make my morning."
+  },
+  {
+   "when": "2026-10-09 12:35:10",
+   "names": [
+    "Heather"
+   ],
+   "text": "[mood: happy] Heather: It's great! I feel like I could walk through a brick wall and not even feel it."
+  },
+  {
+   "when": "2026-10-09 12:39:14",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] Just thinking about how much ink I'd waste on a story about Deacon's nightmares."
+  },
+  {
+   "when": "2026-10-09 12:43:48",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: Fine, fine. You're the boss. [wear: BoS Knight Uniform] There. Satisfied? Now I just need to find someone to salute so I can feel properly arrogant."
+  },
+  {
+   "when": "2026-10-09 12:44:21",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [mood: amused] That's a nice way of saying I'm the only one here who doesn't look like a walking scrap heap."
+  },
+  {
+   "when": "2026-10-09 12:49:34",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: I've already got it on. [mood: puzzled]"
+  },
+  {
+   "when": "2026-10-09 13:06:42",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Finally, some breathing room. [remove: armour] I'm going to find something actually comfortable to wear."
+  },
+  {
+   "when": "2026-10-09 13:07:46",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [remove: armour] [wear: Bathrobe Pink] This is a thousand times better. Don't you think, Deacon?"
+  },
+  {
+   "when": "2026-10-09 13:08:14",
+   "names": [
+    "Faye Croft"
+   ],
+   "text": "Faye Croft: [mood: friendly] Welcome back. Can I get you all something?Piper: Please tell me you've got something stronger than that awful coffee.Deacon: Make it a double. I've had a long day of pretending to be a soldier."
+  },
+  {
+   "when": "2026-10-09 13:15:45",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [use: Beer] Right. My mistake. I was too busy admiring my own reflection in the armor."
+  },
+  {
+   "when": "2026-10-09 13:17:36",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: You don't have to tell me twice. [use: Beer]"
+  },
+  {
+   "when": "2026-10-09 13:17:46",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Gladly. [use: Beer] This is exactly what I needed."
+  },
+  {
+   "when": "2026-10-09 13:19:21",
+   "names": [
+    "Deacon"
+   ],
+   "text": "Deacon: [use: Beer] Ah, that's the stuff. I can feel the stress of the day just evaporating."
+  },
+  {
+   "when": "2026-10-09 13:29:42",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Back to the clanking metal. [wear: Slooty Vault 111 Jumpsuit] [wear: Combat Armor Right Leg] [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Left Leg] [wear: Combat Armor Helmet]"
+  },
+  {
+   "when": "2026-10-09 13:30:18",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: [wear: Red Leather Trench Coat] I'm with him. My skin is practically itching for a fight after that coffee."
+  },
+  {
+   "when": "2026-10-09 13:36:31",
+   "names": [
+    "Piper"
+   ],
+   "text": "Piper: Oh, right. My mistake. [wear: Combat Armor Chest Piece] [wear: Combat Armor Right Arm] [wear: Combat Armor Left Arm] [wear: Combat Armor Right Leg] [wear: Combat Armor Left Leg] [wear: Combat Armor Helmet] There. Now I'm officially a walking tank too."
+  },
+  {
+   "when": "2026-10-09 13:59:52",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: Finally. I can't wait to get out of this clanking tin can. [remove: armour] Deacon: I'm already in my \"fancy\" clothes. I think I'm the only one here who actually knows how to dress for a night out. Heather: Give it a rest, Deacon. I'm getting this gear off the second we're safe. [remove: armour]"
+  },
+  {
+   "when": "2026-10-09 14:09:58",
+   "names": [],
+   "text": "[mood: amused] [chuckle] Did I stutter, darling? I'm simply saying that home is dreadfully dull compared to you."
+  },
+  {
+   "when": "2026-10-09 14:10:12",
+   "names": [],
+   "text": "[mood: amused] [chuckle] Oh, please. Jack can handle his own little projects for once without us holding his hand."
+  },
+  {
+   "when": "2026-10-09 14:10:27",
+   "names": [],
+   "text": "[mood: amused] [chuckle] Of course he did. My dear brother wouldn't know how to get anything done if he didn't have a sturdy pair of shoulders to lean on."
+  },
+  {
+   "when": "2026-10-09 14:10:33",
+   "names": [],
+   "text": "[mood: amused] [chuckle] Now that's just cruel, Sebastian. He's only old if you count the centuries he's spent obsessing over those vials."
+  },
+  {
+   "when": "2026-10-09 14:11:02",
+   "names": [],
+   "text": "[mood: friendly] Good boy. Now, be a dear and tell me what you've been up to while I've been avoiding my brother."
+  },
+  {
+   "when": "2026-10-02 20:55:05",
+   "names": [
+    "Prudence Farr",
+    "Blanche Mead"
+   ],
+   "text": "Prudence Farr: I've noticed it's been a bit darker too, makes it harder to see the stage when I'm performing at the bar, but I'm managing. Blanche Mead: I'll see what I can do, maybe I can get some of the other workers to help me out and we can get those generators up and running soon."
+  },
+  {
+   "when": "2026-09-30 13:19:29",
+   "names": [
+    "Imogene Slade",
+    "Pilot Hayes"
+   ],
+   "text": "Imogene Slade: I've been trying to boost morale at the bar, getting people to open up and talk about what's been going on. Pilot Hayes: Yeah, I've heard the bar's been busy, I'm surprised you're not wiped out by now, all the listening you've been doing."
+  },
+  {
+   "when": "2026-10-08 16:31:50",
+   "names": [
+    "Deacon",
+    "Piper",
+    "Heather"
+   ],
+   "text": "Deacon: Now we're talking. My faith in your leadership is restored. Piper: Don't let it go to your head. I'm still waiting for my share. Heather: I'll take one too if there's any left."
+  },
+  {
+   "when": "2026-10-09 12:54:56",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: Benevolent robots? Now I've heard everything. Deacon: I'll believe that when I see it. Usually, when a robot says it's benevolent, it's just a prelude to \"please stand still while I incinerate you.\" Heather: If they've got some decent supplies, I don't care if they're a little grumpy."
+  },
+  {
+   "when": "2026-10-08 15:13:26",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: See? Finally, some intellectual recognition of my psychological complexity. [amused] Piper: Don't let it go to your head. You're still just a dramatic mess."
+  },
+  {
+   "when": "2026-10-02 22:00:45",
+   "names": [
+    "Pilot Hayes",
+    "Pearl Grant"
+   ],
+   "text": "Pilot Hayes: Well, let me tell you about the time I outran a pack of super mutants in my Vertibird, that was a wild ride. Pearl Grant: [laugh] I've heard that one before, Pilot, but it's always entertaining, tell it again."
+  },
+  {
+   "when": "2026-09-30 12:58:39",
+   "names": [
+    "Alma Rainey",
+    "Dot Briggs"
+   ],
+   "text": "Alma Rainey: I've been noticing some issues with the settler's water bottles, maybe it's related to that. Dot Briggs: We should check the pipes and filters, don't want any contamination getting into our water supply."
+  },
+  {
+   "when": "2026-09-30 12:09:21",
+   "names": [
+    "Cait",
+    "Pilot Hayes"
+   ],
+   "text": "Cait: I'm gettin' a bit hungry, has anyone seen what's for dinner at the bar tonight? Pilot Hayes: I think I saw them bringin' in some fresh meat earlier, maybe we'll get lucky and get some decent grub for a change."
+  },
+  {
+   "when": "2026-10-02 13:22:29",
+   "names": [
+    "Elroy Pettit",
+    "Murray Judd"
+   ],
+   "text": "Elroy Pettit: I've been breaking rocks all day for the new foundation, my back's been killing me, I'm looking forward to a drink myself. Murray Judd: Well, if someone's found my still, I hope they're making good use of it, we could all use a drink after a long day of work."
+  },
+  {
+   "when": "2026-10-08 16:01:50",
+   "names": [
+    "Deacon",
+    "Piper",
+    "Heather"
+   ],
+   "text": "Deacon: Finally. I'm going to find the softest spot in this entire nursery and not move until tomorrow. Piper: Don't let the bedbugs bite, Deacon. Or the rad-roaches. Heather: I'm right behind you. I've had enough excitement for one day."
+  },
+  {
+   "when": "2026-09-30 12:39:49",
+   "names": [
+    "Cait",
+    "Imogene Slade"
+   ],
+   "text": "Cait: I swear, it's like they're tryin' to drive us bloody mad with this repetition, I've got a headache from it. Imogene Slade: I feel you, I've been thinkin' of makIN' a playlist of my own to play at the bar, just to mix things up a bit, what do you think?"
+  },
+  {
+   "when": "2026-10-08 16:30:41",
+   "names": [
+    "Deacon",
+    "Piper",
+    "Heather"
+   ],
+   "text": "Deacon: That's usually the line right before something explodes. Piper: Let's just take your word for it this time. I'm too tired to even imagine a scenario where the Slog turns on us. Heather: I'll believe it when I see the trade go smoothly."
+  },
+  {
+   "when": "2026-09-30 23:53:21",
+   "names": [
+    "Courtney",
+    "Delbert Grove"
+   ],
+   "text": "Courtney: Just be careful out there, I've heard rumors of some rough groups moving into the area. Delbert Grove: Don't worry, we'll keep our guns close and our wits about us, we've dealt with those types before."
+  },
+  {
+   "when": "2026-09-30 20:21:51",
+   "names": [
+    "Cait",
+    "Darlene"
+   ],
+   "text": "Cait: I'm bloody well in, I could use a bit of exercise and some fresh air, been stuck in that settlement for too long. Darlene: Alright, let's gear up and get movin', I've got my Double-Barrel Shotgun and we can take your Combat Shotgun, just in case we run into any trouble."
+  },
+  {
+   "when": "2026-10-06 12:38:47",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: A hatch. Great. Because nothing good ever happens when you start climbing down into holes in the ground. Nick Valentine: Now that's my kind of discovery. Usually leads to a hidden stash or a very angry ghoul."
+  },
+  {
+   "when": "2026-10-03 12:38:27",
+   "names": [
+    "Clara Kline",
+    "Virgil Dalton"
+   ],
+   "text": "Clara Kline: I've been noticing the kids have been getting a bit restless lately, maybe we can think of some new activities to keep them entertained, especially on rainy nights like this. Virgil Dalton: I've got a few ideas, we could set up a little workshop and teach them how to craft some simple items, or have Roscoe teach them some songs to sing along to, that usually lifts everyone's spirits."
+  },
+  {
+   "when": "2026-09-30 23:53:04",
+   "names": [
+    "Delbert Grove",
+    "Lyle Coe"
+   ],
+   "text": "Delbert Grove: I've seen some decent loot in the nearby area, I could join you on that scavenging trip if you want. Lyle Coe: Yeah, that'd be great, an extra pair of eyes is always helpful, and we can cover more ground together."
+  },
+  {
+   "when": "2026-09-30 13:25:47",
+   "names": [
+    "Imogene Slade",
+    "Pilot Hayes",
+    "Cait"
+   ],
+   "text": "Imogene Slade: Actually, I was thinkin' of tryin' out a new recipe, maybe some soup or stew to warm everyone up, what do you think? Pilot Hayes: Sounds like just what we need, somethin' hot and hearty to take our minds off this rain. Cait: Aye, that sounds great, Imogene, you're a lifesaver, I'm starvin' over here."
+  },
+  {
+   "when": "2026-10-09 12:37:33",
+   "names": [
+    "Piper",
+    "Imagine the headline"
+   ],
+   "text": "Piper: [chuckle] Imagine the headline: \"Local Spy Terrified of Ghouls.\" That'd be a real page-turner."
+  },
+  {
+   "when": "2026-10-04 22:32:47",
+   "names": [
+    "Cait",
+    "Curie"
+   ],
+   "text": "Cait: [sigh] Just call it a catchy tune and leave it at that. You're makin' my head spin with all that talk. Curie: My apologies, I shall endeavor to be less analytical. It is simply a habit of my programming."
+  },
+  {
+   "when": "2026-10-09 13:51:49",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: Don't jinx it. That's exactly how it starts. \"It seems abandoned,\" and then suddenly a super mutant is using your head as a footstool. Piper: For once, I hope you're wrong, Deacon. I'd actually love to find a place that's just... empty."
+  },
+  {
+   "when": "2026-10-08 15:12:35",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: It's a figure of speech! Though in this world, it's usually a very literal one. Piper: He's just being dramatic. Ignore him."
+  },
+  {
+   "when": "2026-10-07 12:37:16",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: Your alerts? [chuckle] Man, you're never really off the clock, are you? Piper: I think the settlement is humming along just fine. Everything's fortified, the people are happy, and since we're here, you can see for yourself that nothing's currently on fire."
+  },
+  {
+   "when": "2026-10-09 13:45:39",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: It's a ghost town. I wonder who the last person to leave this office was. Deacon: Probably someone who realized that a newspaper is pretty useless when there's no one left to read it. Heather: Or someone who just wanted to get out before the roof collapsed."
+  },
+  {
+   "when": "2026-10-04 20:46:21",
+   "names": [
+    "Cait",
+    "MacCready"
+   ],
+   "text": "Cait: Finally, something with some real meat on its bones! MacCready: Just keep it away from me."
+  },
+  {
+   "when": "2026-10-02 08:50:36",
+   "names": [
+    "Pilot Hayes",
+    "Nick Valentine"
+   ],
+   "text": "Pilot Hayes: Oh, just some stories about my flying days, before I joined the Minutemen. I've been telling them about the time I outran a pack of super mutants in the Vertibird. Nick Valentine: [laugh] I'm sure that's a story worth hearing. I've had my own share of close calls, but I've never had to outrun super mutants in a Vertibird."
+  },
+  {
+   "when": "2026-10-03 20:18:44",
+   "names": [
+    "Deacon Nye",
+    "Otis Wheatley"
+   ],
+   "text": "Deacon Nye: [laugh] Oh boy, here we go again, what's gotten into you now? Otis Wheatley: [cough] Easy there, let's not get too rowdy, Palmer's still singing over there."
+  },
+  {
+   "when": "2026-10-06 12:24:25",
+   "names": [
+    "Nick Valentine",
+    "Cait"
+   ],
+   "text": "Nick Valentine: Finally. I could hear that thing in my teeth. Cait: About time! I thought my head was gonna split open."
+  },
+  {
+   "when": "2026-10-06 12:37:04",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Don't tell me you've forgotten. It's that misty stretch of coast where the fog rolls in thick enough to hide a whole army of raiders. Nick Valentine: A bit of an optimistic name for a place that looks like it's being swallowed by the ocean, wouldn't you say?"
+  },
+  {
+   "when": "2026-10-08 15:14:32",
+   "names": [
+    "Deacon",
+    "Piper",
+    "Heather"
+   ],
+   "text": "Deacon: Right, the mutant camp. I'm still trying to process the fact that I have to wake up for that. Piper: Stop whining. At least we'll have the power armor this time. Heather: I'm just hoping we can get in and out without too much trouble."
+  },
+  {
+   "when": "2026-10-08 15:45:27",
+   "names": [
+    "Piper",
+    "Heather"
+   ],
+   "text": "Piper: I'm all for it. I could use a bit of a break from the smell of mutant.Deacon: Seriously, stop talking about the scenery. You're making me paranoid. Heather: Let's just get moving before the weather decides to turn on us again."
+  },
+  {
+   "when": "2026-10-04 15:35:30",
+   "names": [
+    "Cait",
+    "Rosie Ramsey"
+   ],
+   "text": "Cait: I'm thinkin' of headin' to the radio, see if any decent music's on - might take me mind off the clouds outside, and maybe they'll play that \"Orange Colored Sky\" song you like, Rosie. Rosie Ramsey: Now that's a great idea, Cait - I could do with a bit of a pick-me-up, and that song always puts a smile on me face."
+  },
+  {
+   "when": "2026-09-30 20:26:58",
+   "names": [
+    "Darlene",
+    "Cait"
+   ],
+   "text": "Darlene: We could check on some trade routes while we're there, see if we can find any new suppliers for the settlement. Cait: Sounds like a plan, I've been lookin' for some new gear too, maybe we can find a decent armor tech to take a look at our stuff."
+  },
+  {
+   "when": "2026-10-07 12:32:20",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: [chuckle] I can tell. You've always had a knack for playing both sides of the fence, haven't you? Piper: Just don't let them get too comfortable. One minute they're your buddies, the next they're telling you your shoes aren't regulation."
+  },
+  {
+   "when": "2026-10-03 13:24:31",
+   "names": [
+    "Thelma Dorn",
+    "MacCready"
+   ],
+   "text": "Thelma Dorn: True enough, but I'd rather have the stock ready than tell a customer I'm out of wool. MacCready: [chuckle] Just don't let the moths get to them before you sell 'em."
+  },
+  {
+   "when": "2026-10-02 23:27:44",
+   "names": [
+    "Maxine Greer",
+    "Loretta Lockett",
+    "Jane Frost"
+   ],
+   "text": "Maxine Greer: I think it's supposed to arrive soon, maybe tomorrow or the day after, I overheard some of the other settlers talking about it. Loretta Lockett: That's good to hear, we're running a bit low on some essentials, and I've got a list of things I need to restock in the shop. Jane Frost: Hopefully they'll bring some decent food, I'm getting tired of the same old mutfruit stew every day."
+  },
+  {
+   "when": "2026-10-06 12:39:31",
+   "names": [
+    "Nick Valentine",
+    "Cait"
+   ],
+   "text": "Nick Valentine: I'm not seeing much from here, just a lot of grey and grime. Cait: Aye, looks like a whole lot of nothing to me. Whenever you're ready to actually do something, just say the word."
+  },
+  {
+   "when": "2026-09-30 20:18:01",
+   "names": [
+    "Darlene",
+    "Cait"
+   ],
+   "text": "Darlene: New settlement, that's interesting, might be a good opportunity for us to stock up on some supplies, or even find some new gear, we could use some fresh equipment, especially with the Institute gone and all the leftover tech just lyin' around. Cait: Exactly, and who knows, maybe we'll find some decent whiskey too, I'm sick of drinkin' that swill they serve at The Slog, a good whiskey is hard to come by these days."
+  },
+  {
+   "when": "2026-10-04 15:35:54",
+   "names": [
+    "Cathleen Vane",
+    "Rosie Ramsey"
+   ],
+   "text": "Cathleen Vane: I'll join you for a bit, but then I've got to get back to me plants - can't let them suffer just because the sun's not out, and we need to keep the food supply steady. Rosie Ramsey: Aye, we don't want any shortages, especially with the provisioner's runs to Starlight Drive-In dependin' on our surplus."
+  },
+  {
+   "when": "2026-10-04 15:29:47",
+   "names": [
+    "Lorraine Pugh",
+    "Teddy Oakes"
+   ],
+   "text": "Lorraine Pugh: Water's been a worry for a while now, we need to figure out a way to get more or ration it better, don't want anyone going thirsty. Teddy Oakes: I've been noticing the mutfruit's been doing alright with less water, Colleen, how's your plant handling it?"
+  },
+  {
+   "when": "2026-09-30 23:48:30",
+   "names": [
+    "Colby Thorne",
+    "Nick Valentine"
+   ],
+   "text": "Colby Thorne: I've heard rumors of some shady dealings going on in Diamond City, you hear anything about that, Nick? Nick Valentine: Actually, I have, there's been talk of contaminated food being sold on the market, I've been looking into it, but haven't found anything concrete yet."
+  },
+  {
+   "when": "2026-10-08 13:54:50",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: My curiosity is peaked. What exactly is this \"catch\" we're picking up? Piper: Probably something that'll get us shot at. I can feel it."
+  },
+  {
+   "when": "2026-10-08 15:14:42",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: As ready as I'll ever be for a walk into a death trap. Deacon: I'm just going to spend my last few hours of freedom contemplating my life choices. Heather: I'm ready. Let's just make sure we're thorough with the perimeter checks."
+  },
+  {
+   "when": "2026-10-08 14:38:00",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: Great. Back to the concrete jungle. I'll just be over here, trying not to be spotted by every raider between here and the walls. Piper: Stop being such a pessimist. We've got the power armor and a plan. Let's go."
+  },
+  {
+   "when": "2026-10-02 12:58:03",
+   "names": [
+    "Nick Valentine",
+    "Clyde Trask"
+   ],
+   "text": "Nick Valentine: I'm thinking of heading to Diamond City later to see if I can dig up any leads on a missing persons case I've been working on. Clyde Trask: Be careful, I've heard rumors of some shady characters operating out of the market, don't want you running into any trouble."
+  },
+  {
+   "when": "2026-10-02 20:40:27",
+   "names": [
+    "Maxine Greer",
+    "Leila Flint",
+    "Francine Tubbs"
+   ],
+   "text": "Maxine Greer: Sounds like a plan, I could do with a cup of tea myself, all this damp's been making my joints ache. Leila Flint: I might join you, a hot cup of tea and some of Prudence's singing would be just what I need to take my mind off the crops for a bit. Francine Tubbs: I'll meet you both there, just need to dry off my Laser first, don't want it rusting out on me."
+  },
+  {
+   "when": "2026-10-06 12:40:01",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Still thinking about that hatch, ain't ya? Nick Valentine: Curiosity's a dangerous thing in this world. Usually leads straight to a trap or a pile of corpses."
+  },
+  {
+   "when": "2026-09-30 20:17:45",
+   "names": [
+    "Darlene",
+    "Cait"
+   ],
+   "text": "Darlene: Raiders, always a problem, and with this rain, it's like they're comin' out of the woodwork, makes it hard to keep the settlements safe, you hear anything about any new Raider camps around here? Cait: Not recently, but I did hear somethin' about a possible new settlement bein' set up north of here, might be worth checkin' out, see if they need any help or if there's any work to be had."
+  },
+  {
+   "when": "2026-10-08 16:05:30",
+   "names": [
+    "Piper",
+    "Deacon"
+   ],
+   "text": "Piper: Poor Travis. He's probably the only thing keeping the Commonwealth from total silence, and he gets called a weapon. Deacon: He's a visionary. A visionary of the most tolerable noise possible."
+  },
+  {
+   "when": "2026-09-30 13:35:54",
+   "names": [
+    "Leila Flint",
+    "Francine Tubbs"
+   ],
+   "text": "Leila Flint: I was thinking of checking on the crops tomorrow, make sure they're doing alright after all the commotion. Francine Tubbs: Sounds like a plan, I might join you, get some fresh air and make sure no one's hurt out there."
+  },
+  {
+   "when": "2026-10-08 15:52:07",
+   "names": [
+    "Heather",
+    "Deacon"
+   ],
+   "text": "Heather: Well, that was quick. Deacon: Too quick. I didn't even get to finish my complaint about the scenery."
+  },
+  {
+   "when": "2026-10-04 20:46:02",
+   "names": [
+    "Cait",
+    "MacCready"
+   ],
+   "text": "Cait: Now you're talking. MacCready: Just don't let her drink the lot of it."
+  },
+  {
+   "when": "2026-10-06 12:45:03",
+   "names": [
+    "Pilot Oakes",
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Pilot Oakes: Sebastian! Long time indeed. What brings you to Somerville? Cait: And what's with the warm welcome? We've got a face full of rust and a stomach full of nothing. Nick Valentine: Just the usual. Dust, dirt, and the occasional attempt on our lives. Pilot Oakes: Well, you've come to the right place. We've got all that and more."
+  },
+  {
+   "when": "2026-10-06 12:34:44",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Great. Back to the dirt and the death. Nick Valentine: Look on the bright side, at least the view changes every few miles."
+  },
+  {
+   "when": "2026-09-30 16:22:35",
+   "names": [
+    "Cait",
+    "Earline Spence"
+   ],
+   "text": "Cait: I'm thinkin' of headin' to the bar to grab a drink, want to join me, Earline Spence? Earline Spence: Sounds good to me, Cait, I could use a break from the shop, let's go see what kind of trouble we can stir up."
+  },
+  {
+   "when": "2026-10-08 14:30:48",
+   "names": [
+    "Piper",
+    "Deacon"
+   ],
+   "text": "Piper: That certainly lit things up. Deacon: Talk about a dramatic entrance. I can see them now, and they look absolutely hideous."
+  },
+  {
+   "when": "2026-10-02 12:57:22",
+   "names": [
+    "Clyde Trask",
+    "Nick Valentine"
+   ],
+   "text": "Clyde Trask: Speaking of which, have you heard anything about the Provisioner's latest supply run to Starlight Drive-In? Nick Valentine: Not recently, but I'm sure they'll be back with some news and goods soon, they're always on the move, trying to keep us stocked up."
+  },
+  {
+   "when": "2026-10-06 12:44:17",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: You reckon the folks at Somerville have any decent booze, or are we back to drinking battery acid? Nick Valentine: Given our luck, it'll probably be something that glows in the dark."
+  },
+  {
+   "when": "2026-10-04 16:06:43",
+   "names": [
+    "Cait",
+    "Althea Kerr"
+   ],
+   "text": "Cait: Seeds, yeah, we'll be needin' to keep an eye on the food supply, make sure we've got enough to go around, don't want anyone goin' hungry. Althea Kerr: Absolutely, I've been keepin' an eye on the inventory, we should be good for now, but I'll make sure to restock if we start runnin' low."
+  },
+  {
+   "when": "2026-10-07 12:37:43",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: Meyer lurks? Now that just sounds like a bad horror novel. Who is this Meyer, and why is he lurking? Piper: Seriously, you're starting to sound like you've seen a ghost. Is there some new threat we should know about, or are you just trying to freak us out?"
+  },
+  {
+   "when": "2026-09-30 13:26:27",
+   "names": [
+    "Imogene Slade",
+    "Pilot Hayes",
+    "Cait"
+   ],
+   "text": "Imogene Slade: Alright, I'll get to work on that, maybe some brahmin stew or somethin' similar, we've got all the ingredients we need right here. Pilot Hayes: That sounds perfect, Imogene, you're the best, I'm lookin' forward to it. Cait: Me too, now let's just hope this rain lets up soon, I'm gettin' a bit sick of bein' cooped up."
+  },
+  {
+   "when": "2026-10-04 20:46:39",
+   "names": [
+    "MacCready",
+    "Cait"
+   ],
+   "text": "MacCready: I've had enough of the wildlife for one day. Cait: Oh, shut it. You're just scared of a little fur."
+  },
+  {
+   "when": "2026-10-04 21:57:41",
+   "names": [
+    "Cait",
+    "MacCready"
+   ],
+   "text": "Cait: [chuckle] Guess we're all thinking the same thing. MacCready: Wonder if the bar's got anything better than that rotgut from the last place."
+  },
+  {
+   "when": "2026-10-09 14:08:51",
+   "names": [
+    "Piper",
+    "Deacon"
+   ],
+   "text": "Piper: We'll be here. Don't be late! Deacon: I'll be the one leaning against the wall looking mysterious. Or just bored. Whatever comes first."
+  },
+  {
+   "when": "2026-09-30 12:58:50",
+   "names": [
+    "Bea Stern",
+    "Leila Flint"
+   ],
+   "text": "Bea Stern: I'll check the pipes, you check the filters, Leila can you make sure the purification chemicals are at the right levels? Leila Flint: Already on it, I was just about to head to the storage room to grab some more."
+  },
+  {
+   "when": "2026-10-05 20:53:39",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Finally. Let's get out of here before I start chewinn' the furniture. Nick Valentine: Lead the way."
+  },
+  {
+   "when": "2026-09-30 20:07:56",
+   "names": [
+    "Ralph Faber",
+    "Vault Security"
+   ],
+   "text": "Ralph Faber: I heard Dr. Penske mentioning the water smells funny, maybe it's related to the purification system. Vault Security: Could be, I'll make a note to check on it, don't want our water supply to become a problem."
+  },
+  {
+   "when": "2026-10-04 18:07:33",
+   "names": [
+    "Pilot Hayes",
+    "Ned Gideon"
+   ],
+   "text": "Pilot Hayes: You bet! I can't spend every waking hour staring at the Vertibird's engine, even if it is the most beautiful thing in the Commonwealth. Besides, this is where all the best stories are told, even if most of 'em are half-true. Ned Gideon: And it's where I can keep an eye on them to make sure they don't accidentally burn the place down."
+  },
+  {
+   "when": "2026-10-08 14:56:08",
+   "names": [
+    "Piper",
+    "Deacon"
+   ],
+   "text": "Piper: Taffington? That's a long walk. Deacon: Great. My feet are already preparing for the disappointment."
+  },
+  {
+   "when": "2026-10-05 21:04:54",
+   "names": [
+    "Nick Valentine",
+    "Cait"
+   ],
+   "text": "Nick Valentine: Now this is more like it. A bit more atmosphere, a bit less... municipal. Cait: Better be. If it's just more opera, I'm throwin' the radio out the window."
+  },
+  {
+   "when": "2026-10-06 12:21:05",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Super Mutants! Ugly bastards! Nick Valentine: Green skins! I'll bet they didn't come for the drinks!"
+  },
+  {
+   "when": "2026-09-30 12:59:09",
+   "names": [
+    "Alma Rainey",
+    "Dot Briggs"
+   ],
+   "text": "Alma Rainey: How's the settlement's food supply holding up after today's attack, Dot? Dot Briggs: Luckily our stores are still intact, but we should probably do an inventory count soon to make sure we're not running low on anything."
+  },
+  {
+   "when": "2026-09-30 13:30:50",
+   "names": [
+    "Leona Fisk",
+    "Emmett Crowe"
+   ],
+   "text": "Leona Fisk: I know, right, she's got a great voice, and it's nice to just relax for a bit, been a tough few days with that attack and all. Emmett Crowe: [sigh] Tell me about it, still finding scraps of raiders' gear around the perimeter."
+  },
+  {
+   "when": "2026-10-02 22:05:52",
+   "names": [
+    "Piper",
+    "Pearl Grant"
+   ],
+   "text": "Piper: Yeah, I was thinking of talking to some of the settlers, see how they like the food we've been serving up, get some quotes for the story. Pearl Grant: Sounds like a plan, I can give you some insight into what's been popular at the bar, and who might be willing to chat with you."
+  },
+  {
+   "when": "2026-10-03 12:39:11",
+   "names": [
+    "Clara Kline",
+    "Virgil Dalton"
+   ],
+   "text": "Clara Kline: Wait, Virgil, I think there's been some misunderstanding, we don't actually have any kids here in Nuka-World Red Rocket, do we? Virgil Dalton: Ah, I must have misspoken, we don't have any children here, I've just been watching out for the settlers while they work, that's all."
+  },
+  {
+   "when": "2026-10-02 18:38:37",
+   "names": [
+    "Harlan Stiles",
+    "Georgia Lund"
+   ],
+   "text": "Harlan Stiles: We should check with Connie, see if she's got any seeds or farming tips to share, she's always been good with that sort of thing. Georgia Lund: That's a good idea, I was just talking to her about the fertilizer situation, maybe we can work out a trade for some of the extras we've got lying around."
+  },
+  {
+   "when": "2026-10-06 12:36:49",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Looks like a few brave souls decided this patch of dirt was the place to be. Nick Valentine: Or they just didn't have anywhere else to go. Either way, hope they've got something better than tinned corn."
+  },
+  {
+   "when": "2026-09-30 12:53:56",
+   "names": [
+    "Cait",
+    "Imogene Slade"
+   ],
+   "text": "Cait: Ugh, don't even get me started on that bloody \"Mighty Mighty Man\" song, it's been playin' all day, I'm ready to shoot the radio. Imogene Slade: I know, right, I've been thinkin' of makin' my own playlist to play at the bar, somethin' to mix things up a bit."
+  },
+  {
+   "when": "2026-10-06 11:40:31",
+   "names": [
+    "Lloyd Penn",
+    "Maxine Greer"
+   ],
+   "text": "Lloyd Penn: [sigh] I'll find you a bottle if you stop your whining. Maxine Greer: Don't encourage her, Lloyd, she'll just end up picking a fight with the furniture."
+  },
+  {
+   "when": "2026-10-06 12:34:16",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Fine, fine! Happy now? I'm practically encased in metal. Nick Valentine: Now that's more like it. Less 'night out at the club' and more 'ready to survive the wasteland'."
+  },
+  {
+   "when": "2026-10-07 12:27:06",
+   "names": [
+    "Piper",
+    "Decon"
+   ],
+   "text": "Piper: Tell me about it. Just seeing that thing floating there is enough to make anyone feel like they're being watched. Decon: [chuckle] At least the view is better from here. I'll take a distant airship over a close-up of a Brotherhood sentinel any day."
+  },
+  {
+   "when": "2026-10-06 12:28:53",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Reckon we'll see more of 'em tomorrow? Nick Valentine: In this wasteland? I wouldn't bet against it."
+  },
+  {
+   "when": "2026-10-08 15:11:09",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: Figures. Because why would anything actually keep working in this dump? Piper: Maybe we can find some spare parts. Or just pray the lights don't go out while we're in the middle of something."
+  },
+  {
+   "when": "2026-10-09 12:50:48",
+   "names": [
+    "Piper",
+    "Heather"
+   ],
+   "text": "Piper: I just hope we don't run into any more of those things from the last time we were in a school. Heather: Tell me about it. I'm still not over that dog."
+  },
+  {
+   "when": "2026-09-30 15:24:48",
+   "names": [
+    "Piper",
+    "Cait"
+   ],
+   "text": "Piper: Fancy wine? You mean the stuff we found at that ruins a while back? I've been meanin' to write a story about that place, but I haven't gotten around to it yet. Cait: Oh, for cryin' out loud, Piper, focus on the whiskey, we can't have a decent night without it, and what's with all these bloody stories you're always goin' on about?"
+  },
+  {
+   "when": "2026-10-05 23:08:41",
+   "names": [
+    "Cait",
+    "Rosie Hamm",
+    "Nick Valentine"
+   ],
+   "text": "Cait: If that tin can brings more circuitry instead of cans, I might actually shoot it. [chuckle] Rosie Hamm: Now, now. Let's not get violent with the delivery service. Nick Valentine: Fair point. We'd be in real trouble if we scared off the only thing bringing us supplies from across the map."
+  },
+  {
+   "when": "2026-10-04 21:58:35",
+   "names": [
+    "Cait",
+    "MacCready"
+   ],
+   "text": "Cait: [chuckle] He's obsessed. MacCready: Can't blame him. Someone's gotta make sure she doesn't crash us into a mountain."
+  },
+  {
+   "when": "2026-10-04 16:33:45",
+   "names": [
+    "Earnest Todd",
+    "Bessie Cragg",
+    "Colleen Pryce"
+   ],
+   "text": "Earnest Todd: I've been keepin' an eye on the walls, makin' sure everything's secure, but I reckon we should be more worried about gettin' some decent food in here, like Cait said. Bessie Cragg: Aye, I've been thinkin' the same, Earnest, we can't have our people goin' hungry, what's the point of havin' a safe settlement if we're all starvin'? Colleen Pryce: I've been tryin' to get the most out of our farm, but it's not easy with the water supply bein' what it is, we need to find a way to get more water in or ration it better."
+  },
+  {
+   "when": "2026-09-30 23:48:09",
+   "names": [
+    "Pilot Hayes",
+    "Nick Valentine"
+   ],
+   "text": "Pilot Hayes: Goodneighbor, that's a tough place, I've flown over it a few times, always seems like something's about to go down. Nick Valentine: Yeah, it's a rough neighborhood, but the people there are good, they just need a bit of help now and then, that's why I like to lend a hand when I can."
+  },
+  {
+   "when": "2026-10-06 12:26:32",
+   "names": [
+    "Nick Valentine",
+    "Cait"
+   ],
+   "text": "Nick Valentine: I'll pass. I've already got enough rust in my joints without taking a swim. Cait: Aye, I'm with the tin man on this one. I'll stick to the bar."
+  },
+  {
+   "when": "2026-10-02 12:56:38",
+   "names": [
+    "Clyde Trask",
+    "Nick Valentine"
+   ],
+   "text": "Clyde Trask: That's true, can never be too careful, I've been trying to get some of the newer settlers to help with watch duties, but it's hard to get them to take it seriously. Nick Valentine: I've seen that before, takes a few close calls for them to realize the importance of keeping watch, maybe we can set up a rotation to make sure everyone's got a turn."
+  },
+  {
+   "when": "2026-10-08 14:29:28",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Dot Ramsey"
+   ],
+   "text": "Piper: I knew it! I knew that silence was too good to be true! Deacon: And here I was, actually starting to relax. Deathclaws! Seriously? Dot Ramsey: Get behind the counter! Everyone, get to cover!"
+  },
+  {
+   "when": "2026-10-05 22:09:41",
+   "names": [
+    "Alton Hartley",
+    "Claude Tripp",
+    "Nick Valentine"
+   ],
+   "text": "Alton Hartley: [sigh] I'll be in the fields if anyone needs me. Claude Tripp: I'm heading to the perimeter. Keep an eye on the gate while I'm gone. Nick Valentine: Will do. I'll just be here, enjoying the silence while it lasts."
+  },
+  {
+   "when": "2026-09-30 13:15:37",
+   "names": [
+    "Blanche Mead",
+    "Cait"
+   ],
+   "text": "Blanche Mead: Trouble's always brewin' somewhere, but I think we've got a good handle on things here, the walls are strong and the settlers are lookin' out for each other, I've been listenin' to Diamond City Radio, they've been playin' some good tunes lately, except for that one song that gets stuck in me head. Cait: Ha, you mean \"Mighty Mighty Man\"? I've been hearin' that one a lot too, gets on me nerves after a while, I'm more of a fan of \"Accentuate The Positive\" myself, Blanche, you like that one?"
+  },
+  {
+   "when": "2026-10-06 12:43:14",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Speak of the devil! There's another one trying to sneak up on you! Nick Valentine: They really are persistent, aren't they? Give 'em hell!"
+  },
+  {
+   "when": "2026-10-02 22:36:53",
+   "names": [
+    "Sybil Cooke",
+    "Jane Frost"
+   ],
+   "text": "Sybil Cooke: I heard Brenda's been salvaging parts to fix up some gear, maybe we can get some new equipment out of the next haul. Jane Frost: That'd be great, we could always use more protection, still a bit shaken from the attack."
+  },
+  {
+   "when": "2026-10-08 14:14:03",
+   "names": [
+    "Piper",
+    "Deacon"
+   ],
+   "text": "Piper: Starlight? I haven't been there in a while. Deacon: Great. More walking. I'm starting to think we're just taking the scenic route through every single ruin in the Commonwealth."
+  },
+  {
+   "when": "2026-10-08 15:35:57",
+   "names": [
+    "Heather",
+    "Piper",
+    "Deacon"
+   ],
+   "text": "Heather: Lead the way. Piper: Hope whoever's shooting is on our side. Deacon: I'll bet my last cap they aren't."
+  },
+  {
+   "when": "2026-09-30 21:29:32",
+   "names": [
+    "Pilot Hayes",
+    "Irma Fox"
+   ],
+   "text": "Pilot Hayes: You know, Irma, I've been thinking, with the Institute gone, maybe it's time we start focusing on rebuilding and settling the area, making it safer for everyone. Irma Fox: [sniff] Rebuilding's a big job, but I suppose it's a start, we could use some stability around here."
+  },
+  {
+   "when": "2026-10-09 13:19:38",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: Sleep well. Deacon: Don't let the bedbugs bite, or the raiders, or whatever else is crawling around out there. Heather: Safe travels. See you later."
+  },
+  {
+   "when": "2026-10-03 12:39:39",
+   "names": [
+    "Janice Colvin",
+    "Herschel Sutton"
+   ],
+   "text": "Janice Colvin: It's quiet nights like these that I like, just us settlers, some music, and the sound of the rain outside, it's peaceful. Herschel Sutton: Aye, Roscoe's singing always seems to match the mood, doesn't it?"
+  },
+  {
+   "when": "2026-10-02 20:55:56",
+   "names": [
+    "Francine Tubbs",
+    "Prudence Farr"
+   ],
+   "text": "Francine Tubbs: That would be great, a bit more light would make a big difference, especially for my patients who come in at night. Prudence Farr: And for my shows, I could use some extra spotlight, it would really add to the atmosphere, make it feel more like a real performance."
+  },
+  {
+   "when": "2026-10-02 22:36:19",
+   "names": [
+    "Bea Stern",
+    "Sybil Cooke"
+   ],
+   "text": "Bea Stern: I was out checking the crops earlier and everything seems to be doing alright, considering. Sybil Cooke: That's good to hear, I was worried the attack might have damaged some of the plants."
+  },
+  {
+   "when": "2026-10-02 20:56:19",
+   "names": [
+    "Blanche Mead",
+    "Francine Tubbs"
+   ],
+   "text": "Blanche Mead: I'll talk to the others and see what we can do, maybe we can even rig up some extra lighting for your shows, Prudence. Francine Tubbs: That sounds like a good idea, it's always nice to have something to look forward to, and your performances are always a highlight of the week."
+  },
+  {
+   "when": "2026-10-03 11:00:34",
+   "names": [
+    "Pilot Hayes",
+    "MacCready"
+   ],
+   "text": "Pilot Hayes: [chuckle] I've seen you handle that thing; I'm not holding my breath. MacCready: Just shut up and fly the damn bird."
+  },
+  {
+   "when": "2026-10-05 20:40:02",
+   "names": [
+    "Nick Valentine",
+    "Cait"
+   ],
+   "text": "Nick Valentine: Makes sense. Can't have the defenses slackin' off after a hit like that. Cait: Go on then, play with your toys. I'll be over here makin' sure no more of those scrap-heaps decide to crash the party."
+  },
+  {
+   "when": "2026-10-08 15:48:57",
+   "names": [
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Deacon: Interesting is a dangerous word. Usually, when you say that, I end up almost getting eaten.Piper: Oh, hush. Let's just see what they've got to offer. Heather: For once, I hope it's actually something useful."
+  },
+  {
+   "when": "2026-09-30 20:32:04",
+   "names": [
+    "Cait",
+    "Darlene"
+   ],
+   "text": "Cait: That sounds like a bloody good lead, I'll have to look Tony up when we get to Diamond City, do you know what kind of caps he's lookin' for? Darlene: Last I heard, he was lookin' for around 500 caps for a decent pistol, but like I said, you can probably haggle him down to 300 or 400 if you've got the right gear to trade."
+  },
+  {
+   "when": "2026-09-30 13:09:59",
+   "names": [
+    "Brenda Shale",
+    "Hamilton Gatlin"
+   ],
+   "text": "Brenda Shale: I've been thinking of rearranging the store, making it easier for people to find what they need, especially with all the new folks we've got coming in. Hamilton Gatlin: That's a good idea, it can get pretty cluttered in there, might help people feel a bit more at ease if things are organized."
+  },
+  {
+   "when": "2026-10-05 21:23:06",
+   "names": [
+    "Rosie Hamm",
+    "Kenji Nakano",
+    "Enid Stiles"
+   ],
+   "text": "Rosie Hamm: I'm still thinking about that cook-off we discussed. It'd be a great way to get everyone out of their shells. Kenji Nakano: [chuckle] I'll enter as long as I can bring some fresh catch from the boat. Enid Stiles: I'll handle the drinks for it. Just need to make sure the fountain is running smooth."
+  },
+  {
+   "when": "2026-10-08 15:47:18",
+   "names": [
+    "Deacon",
+    "Piper",
+    "Heather"
+   ],
+   "text": "Deacon: Positive. I've got a nose for these things. Plus, it's got that specific \"government secret\" vibe that always leads to trouble. Piper: I'm with him on this. It's right there. Heather: Only one way to find out if it's actually a vault or just a very fancy hole in the ground."
+  },
+  {
+   "when": "2026-10-06 12:40:17",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Who's talking? I'm the one with the shotgun! Nick Valentine: Just a bit of caution. It's a habit that's kept me in one piece, mostly."
+  },
+  {
+   "when": "2026-09-30 13:25:13",
+   "names": [
+    "Imogene Slade",
+    "Pilot Hayes",
+    "Cait"
+   ],
+   "text": "Imogene Slade: I feel you both, this rain's been a right pain for the bar too, nobody wants to come out in this mess, and the ones who do just want to complain about the weather. Pilot Hayes: [chuckle] Yeah, I've had my fair share of complaints about the weather from the settlers, but I suppose it's better than bein' out there in it, at least we've got a roof over our heads. Cait: That's true, and a warm drink, Imogene, what've you got cookin' up for us today?"
+  },
+  {
+   "when": "2026-10-02 08:51:01",
+   "names": [
+    "Pilot Hayes",
+    "Nick Valentine"
+   ],
+   "text": "Pilot Hayes: Yeah, it was a real nail-biter. I'm just glad I was able to get out of there in one piece. Nick Valentine: I'll bet. We've all had our share of close calls, but it's good to have people like you around who can spin a good story and take our minds off things."
+  },
+  {
+   "when": "2026-10-08 14:24:27",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: See? I'm not the only one with a functioning set of ears. Piper: I'm still holding out hope that the next track is better. Maybe he's just warming up."
+  },
+  {
+   "when": "2026-10-08 15:49:26",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: Greentop Nursery. I remember when we first headed there to help the settlers with those raiders. Deacon: A nursery? Sounds peaceful. I'm sure it's just a peaceful walk in the park... until something screams. Heather: Hopefully it's actually quiet this time. I'm not in the mood for another fight."
+  },
+  {
+   "when": "2026-10-04 15:25:13",
+   "names": [
+    "Opal Slade",
+    "Thelma North",
+    "Arlene Duvall"
+   ],
+   "text": "Opal Slade: See you later, take care out there. Thelma North: Be safe. Arlene Duvall: Bye."
+  },
+  {
+   "when": "2026-10-08 15:47:26",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: Another one. This is starting to feel like a hobby for you. Deacon: I'm just saying, the more bunkers we find, the higher the chance we find something that actually works. Or something that explodes. Either way, it's exciting. Heather: Just keep your guard up. Bunkers usually mean trouble."
+  },
+  {
+   "when": "2026-10-06 12:27:31",
+   "names": [
+    "Nick Valentine",
+    "Cait"
+   ],
+   "text": "Nick Valentine: Speaking of luck, I'm wondering if any of those mutants were carrying anything useful, or if it was just the usual scrap. Cait: Who cares? I'm just glad they're dead."
+  },
+  {
+   "when": "2026-10-04 16:34:27",
+   "names": [
+    "Lorraine Pugh",
+    "Colleen Pryce",
+    "Cait"
+   ],
+   "text": "Lorraine Pugh: Colleen, how's the farm lookin' for the next harvest, any chance we'll get a decent yield? Colleen Pryce: Honestly, Lorraine, it's lookin' a bit grim, we're managein' to scrape by, but I don't know how much longer we can keep this up without some serious changes. Cait: We need to get that water situation sorted, Colleen's right, we can't keep relyin' on just mutfruit and corn, we need some variety."
+  },
+  {
+   "when": "2026-10-05 21:04:42",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Finally. I'm sick of hearin' that voice chatterin' on about the weather and the latest gossip in the Wall. Nick Valentine: I can't say I blame you. It's a bit repetitive after a while."
+  },
+  {
+   "when": "2026-10-05 21:27:38",
+   "names": [
+    "Rosie Hamm",
+    "Enid Stiles"
+   ],
+   "text": "Rosie Hamm: Exactly. I'm tired of patching up old rags and calling it decor. Enid Stiles: [sigh] Maybe the next batch of supplies from the automaton will have some actual fabrics in it."
+  },
+  {
+   "when": "2026-10-09 13:59:30",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: Count me in. I could use a few drinks and some gossip to write about. Deacon: I'll be there. I've got a sudden craving for something that doesn't taste like a rusty pipe. Heather: Sounds like a plan. I'll see you guys there."
+  },
+  {
+   "when": "2026-10-04 16:18:24",
+   "names": [
+    "Seven",
+    "Rosie Ramsey"
+   ],
+   "text": "Seven: I've been listening to the radio while I work, and they played \"Orange Colored Sky\" earlier, always puts me in a good mood. Rosie Ramsey: [laugh] That's my favorite, I was singing along to it while I was fixing the wall, definitely made the work more enjoyable."
+  },
+  {
+   "when": "2026-10-06 12:39:05",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Suit yourself. I'm not in any rush to crawl into some dark hole if there's no one to shoot down there. Nick Valentine: A prudent choice. Better to scout the perimeter before diving headfirst into whatever's lurking beneath the surface."
+  },
+  {
+   "when": "2026-10-06 23:25:01",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Hope it's more than a pipe pistol. Nick Valentine: Just make sure it doesn't explode in your hand."
+  },
+  {
+   "when": "2026-09-30 20:22:37",
+   "names": [
+    "Cait",
+    "Darlene"
+   ],
+   "text": "Cait: Raiders and animals, that's just the tip of the bloody iceberg, what about all the other crazies runnin' around, like those Children of Atom zealots. Darlene: Ugh, don't even get me started on them, I've had a few run-ins with 'em, they're just lookin' for trouble, always spoutin' off about their stupid Atom."
+  },
+  {
+   "when": "2026-10-02 22:06:34",
+   "names": [
+    "Piper",
+    "Pearl Grant"
+   ],
+   "text": "Piper: Alright, I'll let you get back to work then, nice chatting with you, Pearl. Pearl Grant: Likewise, Piper, have a good one."
+  },
+  {
+   "when": "2026-09-30 21:29:05",
+   "names": [
+    "Diamond City Security",
+    "Irma Fox"
+   ],
+   "text": "Diamond City Security: That's the kind of attitude we need around here, someone who's willing to step up and make a difference, not just sit around waiting for things to happen. Irma Fox: I've got to say, that's clever, thinking you can make a difference, it's not often you meet someone who's actually willing to try."
+  },
+  {
+   "when": "2026-10-02 20:40:02",
+   "names": [
+    "Maxine Greer",
+    "Leila Flint",
+    "Francine Tubbs"
+   ],
+   "text": "Maxine Greer: Speaking of which, I heard Prudence just finished singing at the bar, I love her voice. Leila Flint: Oh, yeah, I caught the end of it, she was singing \"I Go To Sleep\", always a nice tune to unwind to. Francine Tubbs: I could use some unwinding, been a long day at the clinic, think I'll head to the bar and see if Imogene's got any hot tea brewing."
+  },
+  {
+   "when": "2026-10-04 15:19:21",
+   "names": [
+    "Owen Ramsey",
+    "Bessie Cragg"
+   ],
+   "text": "Owen Ramsey: I was talking to one of the kids yesterday, they were asking about fishing in the river, but I told them it's not safe. Bessie Cragg: Good call, I've seen some pretty nasty stuff floating in that water, don't want anyone getting sick."
+  },
+  {
+   "when": "2026-10-06 12:43:58",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: Finally! I can practically smell the beer from here. Nick Valentine: I'll settle for a roof that doesn't leak."
+  },
+  {
+   "when": "2026-10-04 16:07:24",
+   "names": [
+    "Cait",
+    "Althea Kerr"
+   ],
+   "text": "Cait: Yeah, smoothly, that's the ticket, now what's the haps with the trading post, got any new goodies comin' in? Althea Kerr: Actually, I was just about to sort through some new shipments, might have some interesting stuff to put up for sale, want to take a look?"
+  },
+  {
+   "when": "2026-10-04 23:25:46",
+   "names": [
+    "Camille Rusk",
+    "Cathleen Hays",
+    "Callie Ridge"
+   ],
+   "text": "Camille Rusk: I'll do that. The weather's too nice to be fighting bugs all morning. Cathleen Hays: [sigh] True enough. I'm going to head over to the patches now. Callie Ridge: I'm staying put for a bit. It's too early to start worrying about the drinks."
+  },
+  {
+   "when": "2026-10-08 14:54:34",
+   "names": [
+    "Piper",
+    "Deacon"
+   ],
+   "text": "Piper: I'll give you that. We've definitely built up some impressive spots. Deacon: Impressive is one word for it. I prefer \"conspicuous.\" It's a lot easier to spot a target when it's the only thing standing for three miles."
+  },
+  {
+   "when": "2026-09-30 12:41:12",
+   "names": [
+    "Cait",
+    "Imogene Slade"
+   ],
+   "text": "Cait: Pilot Hayes, that's a good idea, he's always tinkerin' with somethin', I'm sure he'd be happy to lend a hand, and I've got some old CDs in my stash, I can dig 'em out for you. Imogene Slade: Brilliant, I'll go talk to him about it, and we can get started on gettin' some new music goin' around here, thanks for the help, Cait."
+  },
+  {
+   "when": "2026-10-08 14:15:22",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: Trudy's always got a stock of something. Maybe we can find something to make this walk more tolerable. Piper: Or at least something that doesn't taste like old tin cans."
+  },
+  {
+   "when": "2026-10-06 12:45:30",
+   "names": [
+    "Pilot Oakes",
+    "Nick Valentine",
+    "Cait"
+   ],
+   "text": "Pilot Oakes: Yeah, got the fuel situation sorted. Ready to fly whenever you need me, Sebastian. Nick Valentine: Good to see you're keeping busy, Oakes. Cait: Now that we've got our bird back in the air, what's the plan, Sebastian?"
+  },
+  {
+   "when": "2026-10-04 15:30:10",
+   "names": [
+    "Colleen Pryce",
+    "Marcella Hollis"
+   ],
+   "text": "Colleen Pryce: It's managing, but I'm getting a bit concerned about the long term, we can't keep relying on just mutfruit and corn, need some variety in our crops. Marcella Hollis: I've been thinking of trying to get some carrots or potatoes in, but like you said, water's the big issue, don't know if it's worth the risk."
+  },
+  {
+   "when": "2026-10-04 15:30:41",
+   "names": [
+    "Rosie Ramsey",
+    "Lorraine Pugh"
+   ],
+   "text": "Rosie Ramsey: I could try to rig up a system to collect rainwater, might help supplement what we've got, but it's not a guaranteed solution. Lorraine Pugh: Worth a shot, I suppose, we can't just sit around waiting for a miracle, [sigh] have to make do with what we have."
+  },
+  {
+   "when": "2026-10-08 15:59:58",
+   "names": [
+    "Piper",
+    "Deacon",
+    "Heather"
+   ],
+   "text": "Piper: I have to agree. It's rare to find a spot that doesn't feel like it's one bad day away from collapse. Deacon: Safe is a relative term. I'll believe it when I've slept through a whole night without checking for tripwires. Heather: I'm just glad to be back. It's a relief not to have to look over my shoulder every two seconds."
+  },
+  {
+   "when": "2026-10-08 16:18:28",
+   "names": [
+    "Piper",
+    "Heather",
+    "Deacon"
+   ],
+   "text": "Piper: Get back! Heather: Get this dog away from me! Deacon: I knew it! The second we stepped out of the gate, the welcoming committee arrived!"
+  },
+  {
+   "when": "2026-09-30 12:40:11",
+   "names": [
+    "Cait",
+    "Imogene Slade"
+   ],
+   "text": "Cait: That's not a half-bad idea, Imogene, we could use some decent tunes around here, something to get people's feet tappin' and their mood lifted, what kind of music were you thinkin' of playin'? Imogene Slade: Oh, I don't know, maybe some old classics, something with a bit of energy to it, I've got a few ideas, but I'd love to hear your input, you've got a good ear for music, Cait."
+  },
+  {
+   "when": "2026-10-08 14:27:07",
+   "names": [
+    "Deacon",
+    "Piper"
+   ],
+   "text": "Deacon: [chuckle] It's a masterpiece of misery. I can practically feel my brain cells packing their bags and leaving. Piper: Alright, alright, I give up! It's officially awful. I'm joining the hate club."
+  },
+  {
+   "when": "2026-10-05 21:27:51",
+   "names": [
+    "Rosie Hamm",
+    "Enid Stiles"
+   ],
+   "text": "Rosie Hamm: [sigh] If we're lucky. Most of what comes through is just scrap and canned goods. Enid Stiles: Still better than scrubbing the floors with sand and hope like the old days."
+  },
+  {
+   "when": "2026-10-06 12:42:41",
+   "names": [
+    "Cait",
+    "Nick Valentine"
+   ],
+   "text": "Cait: More of 'em! They just don't know when to quit! Nick Valentine: I've got the big one, you handle the pests!"
+  },
+  {
+   "when": "2026-10-04 16:07:04",
+   "names": [
+    "Cait",
+    "Althea Kerr"
+   ],
+   "text": "Cait: Good, good, don't want any bloody riots over food, that's the last thing we need, keep the settlers happy and fed, and we'll be golden. Althea Kerr: Ha, no kidding, I've seen what happens when people get desperate, let's just keep everything runnin' smoothly, okay?"
+  }
+ ]
+}

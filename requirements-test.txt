@@ -1,0 +1,12 @@
+# What the SUITE needs to run, as opposed to what the app needs to work.
+# Install alongside requirements.txt:  pip install -r requirements-test.txt
+#
+# Pin with '==', never a single '='. `pytest-asyncio=0.26.0` is not a version
+# pin - pip accepts it, installs nothing useful, and every async test in the
+# suite is then collected and silently never executed. That happened on
+# 2026-08-31 and the suite reported green for weeks. tests/test_suite_integrity.py
+# fails if this file drifts from what is installed.
+pytest==8.4.2
+pytest-asyncio==0.26.0
+pytest-mock==3.15.1
+playwright==1.49.1
