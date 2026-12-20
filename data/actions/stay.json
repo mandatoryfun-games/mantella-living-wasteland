@@ -1,0 +1,17 @@
+{
+    "identifier": "mantella_npc_stay",
+    "name": "StayPut",
+    "description": "Stop coming to the player. Only while speaking with them over the radio, only after you already agreed to come, and only when they tell you not to after all.",
+    "key": "StayPut",
+    "prompt": "Only while you are talking to the player OVER THE RADIO, and only if you have already set off towards them: if the player tells you not to come after all, to stay where you are, to wait there, or to turn back, begin your response with '{key}:' and then say what you say as you settle back in. Do not use it if you never set off. If you would rather keep coming, say so in your own words and do not use it.",
+    "allowed_games": [
+        "fallout4"
+    ],
+    "requires_response": false,
+    "always_offer": true,
+    "is-interrupting": false,
+    "allow_repeat": false,
+    "one-on-one": true,
+    "multi-npc": false,
+    "radiant": false
+}

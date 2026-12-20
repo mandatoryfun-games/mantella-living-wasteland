@@ -1,0 +1,240 @@
+{
+ "model": "google/gemma-4-31b-it",
+ "name": "Mary Hale",
+ "question": "aff231e53d051568e6d06d212c059e6526314f4a37d820ceffc77e73cb259af9",
+ "meant": {
+  "What are you working on here?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Got any new stock": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "How's business here?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "What have you got for sale?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Do you have any duct tape?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Morning. How are the crops?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Can I get a drink?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "You look tired.": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Put some clothes on": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Hello, what's your name?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Looks like our checkpoint is under attack": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Everything alright?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Nice place you've got here.": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ]
+ },
+ "not_meant": {
+  "that might be why they can hear it": [
+   "No",
+   "No",
+   "No"
+  ],
+  "What should I test now?": [
+   "No",
+   "No",
+   "No"
+  ],
+  "Let's head into the bar then": [
+   "No",
+   "No",
+   "No"
+  ],
+  "We can head over there": [
+   "No",
+   "No",
+   "No"
+  ],
+  "I guess we're not too far away from the farm": [
+   "No",
+   "No",
+   "No"
+  ],
+  "mic's open again": [
+   "No",
+   "No",
+   "No"
+  ],
+  "I'm looking at the ground.": [
+   "No",
+   "No",
+   "No"
+  ],
+  "conversation with the grip like you": [
+   "No",
+   "No",
+   "No"
+  ],
+  "Is it recording?": [
+   "No",
+   "No",
+   "No"
+  ],
+  "Hang on, I need to adjust my headset": [
+   "No",
+   "No",
+   "No"
+  ],
+  "no grip look at her and ask her something": [
+   "No",
+   "No",
+   "No"
+  ]
+ },
+ "either": {
+  "Come on, the farm's just up ahead": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ]
+ },
+ "in_a_talk_meant": {
+  "Hey, what was your name again?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "What's your name?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "What are you working on here?": [
+   "yes",
+   "Yes",
+   "Yes"
+  ],
+  "Do you have any duct tape?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Can I get a drink?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "How long have you lived here?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "You there, got a minute?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Got any stimpaks for sale?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  "Is this your farm?": [
+   "Yes",
+   "Yes",
+   "Yes"
+  ]
+ },
+ "in_a_talk_not_meant": {
+  "She's right here": [
+   "No",
+   "No",
+   "No"
+  ],
+  "They're right in front of me, can't you see?": [
+   "No",
+   "No",
+   "No"
+  ],
+  "Yes, there is": [
+   "No",
+   "No",
+   "No"
+  ],
+  "I think we should head back soon": [
+   "No",
+   "No",
+   "No"
+  ],
+  "Let's head into the bar then": [
+   "No",
+   "No",
+   "No"
+  ],
+  "That was a good fight": [
+   "No",
+   "No",
+   "No"
+  ],
+  "The one standing in front of me": [
+   "No",
+   "No",
+   "No"
+  ],
+  "Nick, what do you make of her?": [
+   "no",
+   "No",
+   "No"
+  ],
+  "Yeah, I agree with you": [
+   "No",
+   "No",
+   "No"
+  ],
+  "No, I don't think so": [
+   "No",
+   "No",
+   "No"
+  ],
+  "Did you hear that?": [
+   "No",
+   "No",
+   "No"
+  ]
+ }
+}

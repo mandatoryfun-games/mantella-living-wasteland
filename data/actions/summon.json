@@ -1,0 +1,17 @@
+{
+    "identifier": "mantella_npc_summon",
+    "name": "OnMyWay",
+    "description": "Set off towards the player. Only while speaking with them over the radio, only when they have asked you to come to them, and only if you agree.",
+    "key": "OnMyWay",
+    "prompt": "Only while you are talking to the player OVER THE RADIO: if the player asks you to come to them, join them, meet them or head their way, and you agree, begin your response with '{key}:' and then say what you say as you set off. The game will then walk you there and tell you both how far along you are. Do not use it face to face, do not use it on your own initiative, and do not use it again once you are already on your way. If you would refuse, say so in your own words and do not use it.",
+    "allowed_games": [
+        "fallout4"
+    ],
+    "requires_response": false,
+    "always_offer": true,
+    "is-interrupting": false,
+    "allow_repeat": false,
+    "one-on-one": true,
+    "multi-npc": false,
+    "radiant": false
+}
